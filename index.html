@@ -1,0 +1,3945 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <!-- Scroll To Top Button -->
+<button id="scrollTopBtn" title="Go to top">
+    <i class="fas fa-arrow-up"></i>
+    <link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</button>
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>CAdesk – Best CA Practice Management Software</title>
+<meta name="description" content="CAdesk is an all-in-one CA practice management software with GST reconciliation, task management, client management, audit tracking, and billing automation.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+<link rel="stylesheet" href="style.css">
+<script>
+    
+  
+window.addEventListener('scroll',function(){
+
+  const navbar=document.getElementById('navbar');
+
+  if(window.scrollY > 100){
+      navbar.classList.add('scrolled');
+  }else{
+      navbar.classList.remove('scrolled');
+  }
+
+});
+</script>
+</head>
+<!-- Floating Button -->
+<div class="chat-toggle" id="chatToggle">
+    <i class="fa-regular fa-message"></i>
+</div>
+
+<!-- Chat Window -->
+<div class="chat-popup" id="chatPopup">
+
+    <div class="chat-header">
+
+        <div class="chat-title">
+            <img src="fgf1.png" alt="">
+            <span>CAdesk Assistant</span>
+        </div>
+        <button class="chat-floating-close" id="chatClose">
+        ✕
+    </button>
+    </div>
+
+    <div class="chat-body">
+
+        <div class="chat-message">
+            👋 Welcome to CAdesk.
+            How can we help you today?
+        </div>
+
+        <button class="chat-header-close" id="headerClose">
+        <i class="fa-solid fa-xmark"></i>
+        </button>
+
+        <div class="chat-options">
+
+    <a href="demo.html" class="chat-link-btn">
+        📅 Book a Demo
+    </a>
+
+    <a href="https://www.youtube.com/playlist?list=PL9jWx2mKzZwmXc3O11tc3kMQ0s-CgnImi" class="chat-link-btn">
+        🎥 Watch Videos
+    </a>
+
+    <a href="signup.html" class="chat-link-btn">
+        🚀 Get Started
+    </a>
+
+    <a href="details.html" class="chat-link-btn">
+        📞 Contact Sales
+    </a>
+
+</div>
+        <div class="chat-popup">
+
+    <button class="chat-floating-close" id="chatClose">
+        ✕
+    </button>
+
+    <div class="chat-header">
+        ...
+    </div>
+
+    <div class="chat-body">
+
+        <div class="chat-message">
+            ...
+        </div>
+
+        <div class="chat-options">
+            ...
+        </div>
+
+        <!-- ADD NEW CONTENT HERE -->
+
+    </div>
+
+</div>
+  <div class="chat-info">
+
+    CAdesk uses the information you provide to assist with
+    demo scheduling, GST reconciliation queries, client
+    follow-ups, document management, and onboarding support.
+
+    Read our
+    <a href="privacy.html">Privacy Policy</a>.
+</div>
+
+<div class="chat-input-box">
+
+    <input
+        type="text"
+        placeholder="Ask me anything..."
+    >
+
+    <button>
+        <i class="fa-solid fa-paperclip"></i>
+    </button>
+
+    <button>
+        <i class="fa-regular fa-paper-plane"></i>
+    </button>
+
+</div>
+
+<div class="chat-disclaimer">
+    AI-generated responses may be inaccurate.
+</div>
+    </div>
+
+</div>
+<script>
+const chatToggle =
+document.getElementById('chatToggle');
+
+const chatPopup =
+document.getElementById('chatPopup');
+
+const chatClose =
+document.getElementById('chatClose');
+
+const chatFloatingClose =
+document.getElementById('chatClose');
+
+chatFloatingClose.style.display = "none";
+
+chatToggle.addEventListener('click',()=>{
+
+    chatPopup.classList.add('active');
+    chatToggle.style.display='none';
+
+    chatFloatingClose.style.display='flex';
+
+});
+
+chatFloatingClose.addEventListener('click',()=>{
+
+    chatPopup.classList.remove('active');
+    chatToggle.style.display='flex';
+
+    chatFloatingClose.style.display='none';
+
+});
+const headerClose =
+document.getElementById('headerClose');
+
+headerClose.addEventListener('click',()=>{
+
+    chatPopup.classList.remove('active');
+    chatToggle.style.display='flex';
+
+});
+</script>
+<script>
+document.addEventListener("DOMContentLoaded", function(){
+
+    const fadeElements =
+    document.querySelectorAll(".fade-up");
+
+    const observer =
+    new IntersectionObserver((entries)=>{
+
+        entries.forEach((entry)=>{
+
+            if(entry.isIntersecting){
+                entry.target.classList.add("visible");
+            }
+
+        });
+
+    },{
+        threshold:0.15
+    });
+
+    fadeElements.forEach((element)=>{
+        observer.observe(element);
+    });
+
+});
+</script>
+<a href="#home" id="scrollTopBtn">
+    <i class="fas fa-arrow-up"></i>
+</a>
+<style>
+  #scrollTopBtn{
+
+    position:fixed;
+
+    bottom:30px;
+    right:15px;
+
+    width:55px;
+    height:55px;
+
+    background:#2d2d2d;
+
+    color:#fff;
+
+    border-radius:50%;
+
+    display:flex;
+
+    align-items:center;
+    justify-content:center;
+
+    font-size:20px;
+
+    text-decoration:none;
+
+    box-shadow:0 5px 20px rgba(0,0,0,.2);
+
+    z-index:9999;
+
+    opacity:0;
+    visibility:hidden;
+
+    transform:translateY(20px);
+
+    transition:.4s ease;
+}
+
+#scrollTopBtn.show{
+
+    opacity:1;
+    visibility:visible;
+
+    transform:translateY(0);
+}
+
+#scrollTopBtn:hover{
+
+    background:#2563eb;
+
+    transform:translateY(-5px);
+}
+#scrollTopBtn{
+
+    width:45px;
+    height:45px;
+
+    background:#3a3a3a;
+
+    border-radius:50%;
+
+    color:#fff;
+
+    font-size:16px;
+}
+
+.nav-links a:hover {
+    color: #1c2340!important;
+    background:white!important;
+}
+</style>
+<body>
+
+<div id="progress-bar"></div>
+
+<!-- NAV -->
+<nav id="navbar">
+  <div class="nav-inner">
+    <a href="#" class="nav-logo">
+    <img src="ghg1.png" alt="CAdesk Logo" class="logo-img">
+    </a>
+    <ul class="nav-links">
+      <li><a href="#features">Features</a></li>
+      <li class="nav-dropdown">
+        <a href="#">Solutions</a>
+        <div class="dropdown-panel">
+          <a href="gst.html"><i class="fas fa-file-invoice"></i> GST Reconciliation</a>
+          <a href="file.html"><i class="fas fa-folder-open"></i> File Organizer</a>
+          <a href="whatsapp.html"><i class="fab fa-whatsapp"></i> WhatsApp Connect</a>
+          <a href="audit.html"><i class="fas fa-search-dollar"></i> Audit Management</a>
+          <a href="task.html"><i class="fas fa-tasks"></i> Task Management</a>
+          <a href="billing.html"><i class="fas fa-receipt"></i> Automated Billing</a>
+          <a href="service.html"><i class="fas fa-headset"></i> Service Request</a>
+          <a href="digital.html"><i class="fas fa-globe"></i> Digital Presence</a>
+          <a href="mobile.html"><i class="fas fa-mobile-alt"></i> Mobile App</a>
+          
+        </div>
+      </li>
+      <li><a href="pricing.html">Pricing</a></li>
+      <li><a href="#contact">Contact</a></li>
+      <li><a href="blog.html">Blog</a></li>
+      <li><a href="signup.html" class="nav-cta">
+            Get Started Free
+        </a></li>
+    </ul>
+    <button class="nav-mobile-btn" id="mobileMenuBtn"><i class="fas fa-bars"></i></button>
+  </div>
+</nav>
+<style>
+</style>
+<!-- MOBILE MENU -->
+<div class="mobile-menu" id="mobileMenu">
+  <a href="#features">Features</a>
+  <a href="gst.html">GST Reconciliation</a>
+  <a href="file.html">File Organizer</a>
+  <a href="whatsapp.html">WhatsApp Connect</a>
+  <a href="audit.html">Audit Management</a>
+  <a href="task.html">Task Management</a>
+  <a href="billing.html">Automated Billing</a>
+  <a href="service.html">Service Request</a>
+  <a href="digital.html">Digital Presence</a>
+  <a href="mobile.html">Mobile App</a>
+  <a href="pricing.html">Pricing</a>
+  <a href="#contact">Contact</a>
+  <a href="signup.html" class="mobile-cta">Get Started Free →</a>
+</div>
+<style>
+
+</style>
+
+<!-- HERO -->
+<section class="hero" id="home">
+    <video autoplay muted loop playsinline class="hero-video">
+        <source src="video1.mp4" type="video/mp4">
+    </video>
+
+    <div class="hero-overlay"></div>
+
+    <div class="hero-grid"></div>
+  <div class="hero-inner">
+    <div class="hero-content">
+      <h1 class="hero-title">
+        Optimize Your<br>
+        <span class="highlight">Accounting Practice</span><br>
+        with Cloud Software
+      </h1>
+      <p class="hero-sub">
+        All-in-one practice management platform for Chartered Accountants. GST Reconciliation, Audit Management, Task Tracking, and more — all in one place.
+      </p>
+      <div class="hero-actions">
+        <a href="signup.html" class="btn-primary"><i class="fas fa-rocket"></i> Start Free Trial</a>
+        <a  data-modal="demo" class="btn-ghost"><i class="fas fa-calendar-check"></i> Book a Demo</a>
+      </div>
+      <div class="hero-stats">
+        <div class="hero-stat"><div class="hero-stat-num">500<span>+</span></div><div class="hero-stat-label">CA Firms</div></div>
+        <div class="hero-stat"><div class="hero-stat-num">4.9<span>★</span></div><div class="hero-stat-label">Avg Rating</div></div>
+        <div class="hero-stat"><div class="hero-stat-num">98<span>%</span></div><div class="hero-stat-label">Uptime SLA</div></div>
+      </div>
+    </div>
+    <div class="hero-visual">
+      <div class="hero-card-stack">
+        <div class="hero-main-card">
+          <div class="hero-card-header">
+              <div class="hero-card-title">
+                Practice Automation Overview
+                  </div>
+
+                <div class="hero-card-badge">
+                    ✓ CAdesk Powered
+            </div>
+          </div>
+            </div>
+          <div style="display:flex;justify-content:space-between;margin-top:10px;">
+            <span style="font-size:12px;font-weight: 601;color:rgba(255,255,255,0.4);">Auto Data</span>
+            <span style="font-size:12px;font-weight: 601;color:rgba(255,255,255,0.4);">Follow-ups</span>
+            <span style="font-size:12px;font-weight: 601;color:rgba(255,255,255,0.4);">Alerts</span>
+            <span style="font-size:12px;font-weight: 601;color:rgba(255,255,255,0.4);">Security</span>
+            <span style="font-size:12px;font-weight: 601;color:rgba(255,255,255,0.4);">Cloud</span>
+            <span style="font-size:12px;font-weight: 601;color:rgba(255,255,255,0.4);">Growth</span>
+            <span style="font-size:12px;font-weight: 601;color:rgba(255,255,255,0.4);">Success</span>
+          </div>
+        </div>
+        <div class="hero-float-cards">
+          <div class="hero-mini-card">
+            <div class="hero-mini-icon" style="background:rgba(34,197,94,0.15);"><i class="fas fa-check" style="color:#4ade80;"></i></div>
+            <div>
+              <div class="hero-mini-label">Auto Data Handling</div>
+              <div class="hero-mini-val">24/7</div>
+            </div>
+          </div>
+          <div class="hero-mini-card">
+            <div class="hero-mini-icon" style="background:rgba(245,158,11,0.15);"><i class="fas fa-users" style="color:#fbbf24;"></i></div>
+            <div>
+              <div class="hero-mini-label">Client Follow-ups</div>
+              <div class="hero-mini-val">1000+</div>
+            </div>
+          </div>
+          <div class="hero-mini-card">
+            <div class="hero-mini-icon" style="background:rgba(6,182,212,0.15);"><i class="fas fa-file-invoice" style="color:#22d3ee;"></i></div>
+            <div>
+              <div class="hero-mini-label">Deadline Alerts</div>
+              <div class="hero-mini-val">Real-Time</div>
+            </div>
+          </div>
+          <div class="hero-mini-card">
+            <div class="hero-mini-icon" style="background:rgba(139,92,246,0.15);"><i class="fas fa-shield-alt" style="color:#a78bfa;"></i></div>
+            <div>
+              <div class="hero-mini-label">Secure & Private</div>
+              <div class="hero-mini-val">100%</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+<!-- Scroll Down Indicator -->
+<a href="#features" class="scroll-down">
+    <span></span>
+    <span></span>
+    <span></span>
+</a>
+</section>
+<style>
+    /* Scroll Down Indicator */
+.scroll-down{
+    position:absolute;
+    bottom:30px;
+    left:50%;
+    transform:translateX(-50%);
+    display:flex;
+    flex-direction:column;
+    align-items:center;
+    gap:-5px;
+    z-index:20;
+    text-decoration:none;
+}
+
+.scroll-down span{
+    width:20px;
+    height:20px;
+    border-right:4px solid #fff;
+    border-bottom:4px solid #fff;
+    transform:rotate(45deg);
+    margin:-8px;
+    animation:scrollArrow 2s infinite;
+    opacity:0;
+}
+
+.scroll-down span:nth-child(1){
+    animation-delay:0s;
+}
+
+.scroll-down span:nth-child(2){
+    animation-delay:0.2s;
+}
+
+.scroll-down span:nth-child(3){
+    animation-delay:0.4s;
+}
+
+@keyframes scrollArrow{
+    0%{
+        opacity:0;
+        transform:rotate(45deg) translate(-10px,-10px);
+    }
+    50%{
+        opacity:1;
+    }
+    100%{
+        opacity:0;
+        transform:rotate(45deg) translate(10px,10px);
+    }
+}
+</style>
+<section class="feature-accordion-section fade-section">
+
+    <div class="feature-left">
+
+        <h2 class="feature-heading">
+            Why CA Firms Choose <span>CAdesk</span>
+        </h2>
+
+        <p class="feature-sub">
+            Manage GST, clients, communication, billing, and documents
+            from a single platform designed for Chartered Accountants.
+        </p>
+
+        <!-- ITEM 1 -->
+
+        <div class="accordion-item active">
+
+            <button class="accordion-btn">
+
+                <span>
+                    01 Seamless Client Communication
+                </span>
+
+                <i class="fas fa-chevron-right"></i>
+
+            </button>
+
+            <div class="accordion-content">
+
+                <p>
+                    Stay connected with clients through built-in WhatsApp
+                    and in-app messaging all in one place.
+                </p>
+
+            </div>
+
+        </div>
+
+        <!-- ITEM 2 -->
+
+        <div class="accordion-item">
+
+            <button class="accordion-btn">
+
+                <span>
+                    02 Smart Document Organizer
+                </span>
+
+                <i class="fas fa-chevron-right"></i>
+
+            </button>
+
+            <div class="accordion-content">
+
+                <p>
+                    Secure, searchable document storage linked to each
+                    client and task. No more hunting for files.
+                </p>
+
+            </div>
+
+        </div>
+
+        <!-- ITEM 3 -->
+
+        <div class="accordion-item">
+
+            <button class="accordion-btn">
+
+                <span>
+                    03 Automated GST Reconciliation
+                </span>
+
+                <i class="fas fa-chevron-right"></i>
+
+            </button>
+
+            <div class="accordion-content">
+
+                <p>
+                    Streamline GST workflow with automatic imports,
+                    mismatch detection and one-click filing.
+                </p>
+
+            </div>
+
+        </div>
+
+        <!-- ITEM 4 -->
+
+        <div class="accordion-item">
+
+            <button class="accordion-btn">
+
+                <span>
+                    04 Faster Billing & Collections
+                </span>
+
+                <i class="fas fa-chevron-right"></i>
+
+            </button>
+
+            <div class="accordion-content">
+
+                <p>
+                    Track time, auto-generate invoices and get paid
+                    faster using integrated billing solutions.
+                </p>
+
+            </div>
+
+        </div>
+
+    </div>
+
+    <div class="feature-right">
+
+        <img src="sds8.png" alt="Dashboard">
+
+    </div>
+
+</section>
+<style>
+    /* SECTION */
+
+.feature-accordion-section{
+    max-width:1400px;
+    margin:auto;
+    padding:70px 40px;
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+    gap:50px;
+}
+
+/* SCROLL EFFECT */
+
+.fade-section{
+    opacity:0;
+    transform:translateY(80px);
+    transition:all 1s ease;
+}
+
+.fade-section.show{
+    opacity:1;
+    transform:translateY(0);
+}
+
+/* LEFT */
+
+.feature-left{
+    flex:1;
+}
+
+.feature-heading{
+    font-size:37px;
+    line-height:1.2;
+    font-weight:600;
+    margin-bottom:5px;
+    color:black;
+}
+
+.feature-heading span{
+    color:black;
+}
+
+.feature-sub{
+    font-size:18px;
+    line-height:1.5;
+    color:revert;
+    margin-bottom:15px;
+}
+
+/* ACCORDION */
+
+.accordion-item{
+    background:#fff;
+    border-radius:16px;
+    margin-bottom:20px;
+    overflow:hidden;
+    box-shadow:0 10px 25px rgba(0,0,0,.05);
+    transition:.4s;
+}
+
+.accordion-item:hover{
+    transform:translateY(-5px);
+    box-shadow:0 15px 35px rgba(37,99,235,.12);
+}
+
+.accordion-btn{
+    width:100%;
+    border:none;
+    background:#fff;
+    padding:20px 30px;
+    cursor:pointer;
+
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+
+    font-size:26px;
+    font-weight:600;
+
+    color:#1e3a8a;
+    transition:.3s;
+}
+
+.accordion-btn span{
+    text-align:left;
+}
+
+.accordion-btn i{
+    font-size:18px;
+    transition:.4s;
+}
+
+/* ACTIVE */
+
+.accordion-item.active .accordion-btn{
+    color:#38bdf8;
+}
+
+.accordion-item.active .accordion-btn i{
+    transform:rotate(90deg);
+}
+
+/* CONTENT */
+
+.accordion-content{
+    max-height:0;
+    overflow:hidden;
+    transition:max-height .5s ease;
+}
+
+.accordion-content p{
+    padding:0 30px 30px;
+    font-size:18px;
+    line-height:1.5;
+    color:#475569;
+}
+
+/* RIGHT IMAGE */
+
+.feature-right{
+    flex:1;
+}
+
+.feature-right img{
+    width:100%;
+    max-width:650px;
+    display:block;
+    margin:auto;
+    transition:.5s;
+}
+
+.feature-right img:hover{
+    transform:scale(1.03);
+}
+
+/* TABLET */
+
+@media(max-width:991px){
+
+    .feature-accordion-section{
+        flex-direction:column-reverse;
+        text-align:center;
+    }
+
+    .feature-heading{
+        font-size:42px;
+    }
+
+    .accordion-btn{
+        font-size:22px;
+    }
+
+}
+
+/* MOBILE */
+
+@media(max-width:768px){
+
+    .feature-accordion-section{
+        padding:60px 20px;
+    }
+
+    .feature-heading{
+        font-size:34px;
+    }
+
+    .feature-sub{
+        font-size:16px;
+    }
+
+    .accordion-btn{
+        font-size:18px;
+        padding:22px;
+    }
+
+    .accordion-content p{
+        font-size:15px;
+    }
+
+}
+</style>
+<section id="features">
+    <div class="features-title">
+        <h2>Key Features</h2>
+    </div>
+    
+<section class="feature-stack">
+
+    <!-- 1 -->
+    <div class="feature-panel">
+        <img src="fgf4.png" alt="GST Reconciliation">
+
+        <div class="feature-content">
+            <h2>GST Reconciliation</h2>
+
+            <p>
+                Automatically match GSTR-2A, 2B and purchase data, identify mismatches,
+                and simplify GST compliance.
+            </p>
+
+            <div class="feature-meta">
+                Automated Matching | Error Detection
+            </div>
+
+            <a href="gst.html" class="explore-btn">
+                Explore More
+            </a>
+        </div>
+    </div>
+
+    <!-- 2 -->
+    <div class="feature-panel">
+        <img src="fgf5.png" alt="File Organizer">
+
+        <div class="feature-content">
+            <h2>File Organizer</h2>
+
+            <p>
+                Store, organize, and retrieve client documents instantly
+                with secure cloud-based access.
+            </p>
+
+            <div class="feature-meta">
+                Cloud Storage | Smart Search
+            </div>
+
+            <a href="file.html" class="explore-btn">
+                Explore More
+            </a>
+        </div>
+    </div>
+
+    <!-- 3 -->
+    <div class="feature-panel">
+        <img src="jkj4.png" alt="WhatsApp Integration">
+
+        <div class="feature-content">
+            <h2>WhatsApp Connect</h2>
+
+            <p>
+                Send reminders, notices, reports, and updates directly to
+                clients through WhatsApp.
+            </p>
+
+            <div class="feature-meta">
+                Instant Messaging | Client Updates
+            </div>
+
+            <a href="whatsapp.html" class="explore-btn">
+                Explore More
+            </a>
+        </div>
+    </div>
+
+    <!-- 4 -->
+    <div class="feature-panel">
+        <img src="gfg2.png" alt="Task Automation">
+
+        <div class="feature-content">
+            <h2>Audit Management</h2>
+
+            <p>
+                Handle the complete audit cycle
+                from planning to reporting  
+                efficiently in one platform.
+            </p>
+
+            <div class="feature-meta">
+                Workflow Automation | Smart Alerts
+            </div>
+
+            <a href="audit.html" class="explore-btn">
+                Explore More
+            </a>
+        </div>
+    </div>
+
+    <!-- 5 -->
+    <div class="feature-panel">
+        <img src="dfd4.png" alt="Billing">
+
+        <div class="feature-content">
+            <h2>Task Management</h2>
+
+            <p>
+               Assign, monitor, and streamline
+                team tasks with structured
+                workflows and clear timelines.
+            </p>
+
+            <div class="feature-meta">
+                Task Assignment | Deadline Tracking
+            </div>
+
+            <a href="task.html" class="explore-btn">
+                Explore More
+            </a>
+        </div>
+    </div>
+
+    <!-- 6 -->
+    <div class="feature-panel">
+        <img src="pop1.png" alt="Compliance Tracking">
+
+        <div class="feature-content">
+            <h2>Automated Billing</h2>
+
+            <p>
+                Creates invoices instantly, enables
+                quick payments, and keeps client
+                records organized all with minimal
+                effort.
+            </p>
+
+            <div class="feature-meta">
+                Invoice Automation | Payment Tracking
+            </div>
+
+            <a href="billing.html" class="explore-btn">
+                Explore More
+            </a>
+        </div>
+    </div>
+
+    <!-- 7 -->
+    <div class="feature-panel">
+        <img src="gfg4.png" alt="Client Management">
+
+        <div class="feature-content">
+            <h2>Service Request</h2>
+
+            <p>
+                Convert client requests into trackable tickets
+                and resolve them efficiently from one dashboard.
+            </p>
+
+            <div class="feature-meta">
+                Client Requests | Service Management
+            </div>
+
+            <a href="service.html" class="explore-btn">
+                Explore More
+            </a>
+        </div>
+    </div>
+
+    <!-- 8 -->
+    <div class="feature-panel">
+        <img src="gfg9.png" alt="Analytics Dashboard">
+
+        <div class="feature-content">
+            <h2>Digital Presence</h2>
+
+            <p>
+                Build your own website with easy-
+                to-use tools to showcase your
+                services and attract clients online.
+            </p>
+
+            <div class="feature-meta">
+                Digital Branding | Online Visibility
+            </div>
+
+            <a href="digital.html" class="explore-btn">
+                Explore More
+            </a>
+        </div>
+    </div>
+
+     <!-- 9 -->
+    <div class="feature-panel">
+        <img src="pkl5.png" alt="Analytics Dashboard">
+
+        <div class="feature-content">
+            <h2>Mobile Application</h2>
+
+            <p>
+                Your CA office, now in your pocket!
+                Handle tasks, clients, and service
+                requests effortlessly with the
+                CAdesk Mobile App.
+            </p>
+
+            <div class="feature-meta">
+                Anywhere Access | Real-Time Management
+            </div>
+
+            <a href="mobile.html" class="explore-btn">
+                Explore More
+            </a>
+        </div>
+    </div>
+</section>
+<style>
+
+.features-title{
+    text-align:center;
+    margin-bottom:40px;
+}
+
+.features-title h2{
+    font-size:39px;
+    font-weight:600;
+    margin:0;
+    color:#222;
+}
+    .feature-stack{
+    position:relative;
+    width:100%;
+    max-width:1200px;
+    margin:auto;
+    padding:35px 0;
+}
+
+.feature-panel{
+    position:sticky;
+    top:80px;
+    height:80vh;
+    margin-bottom:120px;
+    border-radius:24px;
+    overflow:hidden;
+    box-shadow:0 20px 60px rgba(0,0,0,.15);
+}
+
+.feature-panel img{
+    width:100%;
+    height:100%;
+    object-fit:cover;
+}
+
+.feature-content{
+    position:absolute;
+    top:60px;
+    left:60px;
+
+    width:420px;
+    max-width:90%;
+
+    background:#fff;
+    padding:40px;
+    border-radius:20px;
+
+    box-shadow:0 15px 40px rgba(0,0,0,.12);
+}
+
+.feature-content h2{
+    font-size:33px;
+    line-height:1.1;
+    margin-bottom:15px;
+    margin-top: 15px;
+    font-weight:600;
+}
+
+.feature-content p{
+    font-size:1rem;
+    line-height:1.6;
+    color:#666;
+    margin-bottom:25px;
+}
+
+.feature-meta{
+    font-size:15px;
+    font-weight:600;
+    margin-bottom:25px;
+    color:#222;
+}
+
+.explore-btn{
+    display:inline-block;
+    padding:14px 28px;
+    background:#0d6efd;
+    color:#fff;
+    text-decoration:none;
+    border-radius:50px;
+    font-weight:600;
+    transition:.3s;
+}
+
+.explore-btn:hover{
+    background:#0d6efd;
+    transform:translateY(-3px);
+}
+
+@media(max-width:991px){
+
+    .feature-panel{
+        height:70vh;
+    }
+
+    .feature-content{
+        left:30px;
+        top:30px;
+        width:350px;
+        padding:25px;
+    }
+
+    .feature-content h2{
+        font-size:2rem;
+    }
+}
+
+@media(max-width:768px){
+
+    .feature-panel{
+        height:65vh;
+    }
+
+    .feature-content{
+        width:calc(100% - 40px);
+        left:20px;
+        bottom:20px;
+        top:auto;
+    }
+}
+</style>
+
+    <div class="container">
+
+        <div class="section-heading">
+            <h2>
+                Unlock the Power of CAdesk: Here's Why You Should Switch
+            </h2>
+
+            <p>
+                CAdesk streamlines your accounting tasks by automating GST
+                reconciliation, client follow-ups via WhatsApp and document
+                management from a centralized platform.
+            </p>
+        </div>
+
+        <div class="scroll-layout">
+
+            <!-- LEFT STICKY IMAGE -->
+
+            <div class="sticky-image-wrapper">
+
+                <img src="pkl1.png"
+                     class="scroll-image active"
+                     data-img="1">
+
+                <img src="pkl4.png"
+                     class="scroll-image"
+                     data-img="2">
+
+                <img src="pkl2.png"
+                     class="scroll-image"
+                     data-img="3">
+
+                <img src="pkl5.png"
+                     class="scroll-image"
+                     data-img="4">
+
+            </div>
+
+            <!-- RIGHT CONTENT -->
+
+            <div class="scroll-content">
+
+                <div class="content-step active"
+                     data-target="1">
+
+                    <span class="step-no">01</span>
+
+                    <h3>Traditional Accounting Challenges</h3>
+
+                    <p>
+                        Manual data entry, missed deadlines,
+                        chasing clients and document management
+                        consume valuable working hours.
+                    </p>
+
+                </div>
+
+                <div class="content-step"
+                     data-target="2">
+
+                    <span class="step-no">02</span>
+
+                    <h3>Automated Data Handling</h3>
+
+                    <p>
+                        Import data automatically and eliminate
+                        repetitive manual work. Reduce errors
+                        and save hours every week.
+                    </p>
+
+                </div>
+
+                <div class="content-step"
+                     data-target="3">
+
+                    <span class="step-no">03</span>
+
+                    <h3>Smart Deadline Alerts</h3>
+
+                    <p>
+                        Never miss GST, TDS or compliance
+                        deadlines with intelligent reminders
+                        and task management.
+                    </p>
+
+                </div>
+
+                <div class="content-step"
+                     data-target="4">
+
+                    <span class="step-no">04</span>
+
+                    <h3>Work From Anywhere</h3>
+
+                    <p>
+                        Access files, clients and tasks securely
+                        from any device, anywhere, anytime.
+                    </p>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+<style>
+ .cadesk-scroll-section{
+    max-width:1200px;
+    margin:0 auto;
+    padding:55px 40px;
+}
+
+.section-heading{
+    text-align:center;
+    max-width:1100px;
+    margin:0 auto 30px;
+}
+
+.section-heading h2{
+    font-size:36px;
+    font-weight:600;
+    margin-bottom:0px;
+    color:#222;
+}
+
+.section-heading p{
+    font-size:19px;
+    line-height:1.6;
+    color:#666;
+}
+
+.scroll-layout{
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    padding: 30px 40px;
+    gap:55px;
+    align-items:start;
+}
+
+.sticky-image-wrapper{
+    position:sticky;
+    top:120px;
+    width: 100%;
+
+    height:auto;
+
+    border-radius:24px;
+    aspect-ratio:4/3;
+    overflow:hidden;
+
+    background:#fff;
+
+    box-shadow:
+    0 15px 50px rgba(0,0,0,.08);
+}
+.scroll-image{
+    position:absolute;
+    inset:0;
+
+    width:100%;
+    height:100%;
+
+    object-fit:cover;
+
+    opacity:0;
+
+    transform:scale(1.05);
+
+    transition:
+    opacity .8s ease,
+    transform .8s ease;
+}
+
+.scroll-image.active{
+    opacity:1;
+    transform:scale(1);
+}
+
+.scroll-content{
+    display:flex;
+    flex-direction:column;
+}
+
+.content-step{
+
+    min-height:70vh;
+
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+
+    opacity:.25;
+
+    transition:.5s ease;
+
+    border-bottom:1px solid #e5e5e5;
+}
+
+.content-step.active{
+    opacity:1;
+}
+
+.step-no{
+    font-size:50px;
+    line-height:1;
+    color:#0d6efd;
+    font-weight:601;
+    margin-bottom:10px;
+}
+
+.content-step h3{
+    font-size:33px;
+    line-height: 1.2;
+    font-weight:600;
+    margin-bottom:5px;
+    color:#111;
+}
+
+.content-step p{
+    font-size:19px;
+    line-height:1.5;
+    color:#666;
+    max-width:650px;
+}
+
+@media(max-width:991px){
+
+.scroll-layout{
+    grid-template-columns:1fr;
+    gap:40px;
+}
+
+.sticky-image-wrapper{
+    position:relative;
+    top:0;
+    height:400px;
+}
+
+.content-step{
+    min-height:auto;
+    padding:80px 0;
+}
+
+.section-heading h2{
+    font-size:36px;
+}
+
+.content-step h3{
+    font-size:32px;
+}
+
+.step-no{
+    font-size:60px;
+}
+}
+</style>
+<script>
+
+document.addEventListener("DOMContentLoaded", function(){
+
+    const steps =
+    document.querySelectorAll(".content-step");
+
+    const images =
+    document.querySelectorAll(".scroll-image");
+
+    function updateActive(){
+
+        let activeStep = null;
+
+        steps.forEach(step=>{
+
+            const rect =
+            step.getBoundingClientRect();
+
+            const trigger =
+            window.innerHeight * 0.45;
+
+            if(
+                rect.top <= trigger &&
+                rect.bottom >= trigger
+            ){
+                activeStep = step;
+            }
+
+        });
+
+        if(!activeStep) return;
+
+        steps.forEach(step=>{
+            step.classList.remove("active");
+        });
+
+        activeStep.classList.add("active");
+
+        const target =
+        activeStep.dataset.target;
+
+        images.forEach(img=>{
+            img.classList.remove("active");
+        });
+
+        const currentImage =
+        document.querySelector(
+            `.scroll-image[data-img="${target}"]`
+        );
+
+        if(currentImage){
+            currentImage.classList.add("active");
+        }
+    }
+
+    window.addEventListener("scroll", updateActive);
+
+    updateActive();
+
+});
+
+</script>
+
+<!-- SPLIT 1: GST -->
+<section class="feature-accordion-section fade-section">
+  <div class="section-inner">
+    <div class="split reveal">
+      <div class="split-img reveal-left">
+        <img src="dfd1.png" alt="GST Reconciliation">
+        <div class="split-img-overlay">
+          <span>Mismatches Detected</span>
+          <span class="badge">0 Errors</span>
+        </div>
+      </div>
+      <div class="reveal-right">
+        <h2 class="section-title">Smarter GST Compliance, Done in Minutes</h2>
+        <p class="section-sub">Stop spending hours on manual reconciliation. CAdesk automates the entire GST workflow from data import to filing.</p>
+        <ul class="benefit-list">
+          <li>
+            <div class="benefit-icon c-blue"><i class="fas fa-cloud-download-alt"></i></div>
+            <div class="benefit-text"><h4>Auto Upload & Smart Validation</h4><p>Easily upload GST data from any accounting software. CAdesk automatically validates and identifies mismatches.</p></div>
+          </li>
+          <li>
+            <div class="benefit-icon c-cyan"><i class="fas fa-sync-alt"></i></div>
+            <div class="benefit-text"><h4>One-Click Correction & Sync</h4><p>Fix errors instantly with auto-correct. Finalized data is seamlessly synced to the GST portal.</p></div>
+          </li>
+          <li>
+            <div class="benefit-icon c-green"><i class="fas fa-clipboard-check"></i></div>
+            <div class="benefit-text"><h4>Direct Filing with OTP Verification</h4><p>Review returns and file directly without JSON conversion using secure OTP verification.</p></div>
+          </li>
+        </ul>
+        <a href="gst.html" class="btn-primary" style="margin-top:24px;">Learn More <i class="fas fa-arrow-right"></i></a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SPLIT 2: WhatsApp -->
+<section class="feature-accordion-section fade-section" style="background:var(--surface)">
+  <div class="section-inner">
+    <div class="split reverse reveal">
+      <div class="reveal-right">
+        <h2 class="section-title">Client Communication Made Effortless</h2>
+        <p class="section-sub">Connect with clients instantly via WhatsApp from within CAdesk — all messages tracked, all files organized automatically.</p>
+        <ul class="benefit-list">
+          <li>
+            <div class="benefit-icon c-green"><i class="fas fa-comments"></i></div>
+            <div class="benefit-text"><h4>Direct Client Communication</h4><p>All messages tracked in one place — no more missed updates or app switching.</p></div>
+          </li>
+          <li>
+            <div class="benefit-icon c-blue"><i class="fas fa-file-import"></i></div>
+            <div class="benefit-text"><h4>Auto File Import & Categorization</h4><p>Files shared on WhatsApp are automatically saved in CAdesk, organized by client and financial year.</p></div>
+          </li>
+          <li>
+            <div class="benefit-icon c-gold"><i class="fas fa-bell"></i></div>
+            <div class="benefit-text"><h4>Automatic Reminders</h4><p>CAdesk sends timely WhatsApp reminders to clients for upcoming deadlines — reducing follow-ups.</p></div>
+          </li>
+        </ul>
+        <a href="whatsapp.html" class="btn-primary" style="margin-top:24px;">Learn More <i class="fas fa-arrow-right"></i></a>
+      </div>
+      <div class="split-img reveal-left">
+        <img src="dfd3.png" alt="WhatsApp Integration">
+        <div class="split-img-overlay">
+          <span>Messages Synced</span>
+          <span class="badge">Real-time</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SPLIT 3: Audit -->
+<section class="feature-accordion-section fade-section">
+  <div class="section-inner">
+    <div class="split reveal">
+      <div class="split-img reveal-left">
+        <img src="dfd4.png" alt="Audit Management">
+        <div class="split-img-overlay">
+          <span>Audits This Month</span>
+          <span class="badge">28 Active</span>
+        </div>
+      </div>
+      <div class="reveal-right">
+        <h2 class="section-title">Simplify Every Stage of the Audit</h2>
+        <p class="section-sub">From planning to reporting — manage the full audit lifecycle with zero friction and complete transparency.</p>
+        <ul class="benefit-list">
+          <li>
+            <div class="benefit-icon c-gold"><i class="fas fa-calendar-alt"></i></div>
+            <div class="benefit-text"><h4>Plan Audits with Ease</h4><p>Create recurring audit schedules, assign team members, and track timelines — all synced to your calendar.</p></div>
+          </li>
+          <li>
+            <div class="benefit-icon c-purple"><i class="fas fa-folder"></i></div>
+            <div class="benefit-text"><h4>Everything in One Place</h4><p>Manage client files, auditor notes, and raised queries in a centralized panel.</p></div>
+          </li>
+          <li>
+            <div class="benefit-icon c-cyan"><i class="fas fa-chart-bar"></i></div>
+            <div class="benefit-text"><h4>Transparent Progress</h4><p>Visual dashboards show where each audit stands — so both your team and clients stay informed in real time.</p></div>
+          </li>
+        </ul>
+        <a href="audit.html" class="btn-primary" style="margin-top:24px;">Learn More <i class="fas fa-arrow-right"></i></a>
+      </div>
+    </div>
+  </div>
+</section>
+<section class="video-showcase">
+
+    <div class="video-overlay"></div>
+
+    <div class="video-content">
+
+        <a href="https://www.youtube.com/watch?v=YBCIYRNXZqg&list=PL9jWx2mKzZwmXc3O11tc3kMQ0s-CgnImi&index=1&pp=iAQB"
+           class="play-btn"
+           target="_blank">
+
+            <i class="fas fa-play"></i>
+
+        </a>
+
+        <h2>
+            Transform Your CA Practice with CAdesk
+        </h2>
+
+        <p>
+            Welcome to the official CAdesk video collection!
+
+            Discover how to automate GST reconciliation,
+            manage client data, organize files, track audits,
+            handle service requests, communicate through WhatsApp,
+            and collaborate seamlessly with your team.
+        </p>
+
+        <a href="https://www.youtube.com/watch?v=YBCIYRNXZqg&list=PL9jWx2mKzZwmXc3O11tc3kMQ0s-CgnImi"
+           class="video-btn"
+           target="_blank">
+        </a>
+
+    </div>
+
+</section>
+  <style>
+    .video-showcase{
+
+    position:relative;
+
+    min-height:700px;
+
+    display:flex;
+
+    align-items:center;
+
+    justify-content:center;
+
+    text-align:center;
+
+    overflow:hidden;
+
+    background:
+    linear-gradient(
+        rgba(0,0,0,.55),
+        rgba(0,0,0,.65)
+    ),
+    url("hgh1.png");
+
+    background-size:cover;
+    background-position:center;
+    background-attachment:fixed;
+
+    padding:120px 30px;
+}
+.video-content h2{
+    color:#ffffff;
+    font-size:60px;
+    font-weight:600;
+    margin-bottom:25px;
+
+    text-shadow:
+    0 2px 15px rgba(0,0,0,.4);
+}
+.video-content p{
+    color:#ffffff;
+
+    font-size:20px;
+
+    line-height:1.8;
+
+    max-width:950px;
+
+    margin:0 auto 40px;
+
+    text-shadow:
+    0 2px 10px rgba(0,0,0,.4);
+}
+.play-btn{
+
+    width:120px;
+    height:120px;
+
+    border:4px solid #ffffff;
+
+    border-radius:50%;
+
+    display:flex;
+
+    align-items:center;
+    justify-content:center;
+
+    margin:0 auto 35px;
+
+    color:#ffffff;
+
+    text-decoration:none;
+
+    background:rgba(255,255,255,0.05);
+
+    backdrop-filter:blur(5px);
+
+    box-shadow:
+    0 0 30px rgba(255,255,255,.15);
+
+    transition:.4s ease;
+}
+.play-btn i{
+
+    font-size:48px;
+
+    color:#ffffff;
+
+    margin-left:6px; /* makes triangle visually centered */
+}
+
+  </style>
+  <section class="recent-blogs-section">
+
+    <!-- LEFT SIDE -->
+
+    <div class="blogs-left fade up">
+
+        <span class="blogs-tag">
+            📚 Recent Blogs
+        </span>
+
+        <h2>
+            Stay Updated with
+            GST News &
+            Compliance Insights.
+        </h2>
+
+        <p>
+            Explore the latest GST updates, filing guides,
+            notice management strategies, TDS changes,
+            and practical insights designed to help
+            CA firms stay compliant, productive,
+            and future-ready.
+        </p>
+
+        <div class="blogs-btns">
+
+            <a href="blog.html" class="blog-btn-primary">
+                View All Blogs
+            </a>
+
+            <a href="https://www.youtube.com/@TechKshetra-Info24" class="blog-btn-outline">
+                Subscribe
+            </a>
+
+        </div>
+
+    </div>
+
+    <!-- RIGHT SIDE -->
+
+    <div class="blogs-right">
+
+        <div class="blog-card fade up">
+            <h3>E-Way Bill Advisory</h3>
+
+            <hr>
+
+            <ul>
+                <li>Upcoming enhancements for taxpayers.</li>
+                <li>Updated interstate transaction rules.</li>
+            </ul>
+
+            <hr>
+
+            <a href="blog2.html">Read More →</a>
+        </div>
+
+        <div class="blog-card fade up">
+            <h3>GST 2.0 Explained</h3>
+
+            <hr>
+
+            <ul>
+                <li>New GST slab structure explained.</li>
+                <li>Impact on businesses and taxpayers.</li>
+            </ul>
+
+            <hr>
+
+            <a href="gst2.0.html">Read More →</a>
+        </div>
+
+        <div class="blog-card fade up">
+            <h3>GST Notice Management</h3>
+
+            <hr>
+
+            <ul>
+                <li>Risk-free GST notice resolution.</li>
+                <li>Smart compliance tracking framework.</li>
+            </ul>
+
+            <hr>
+
+            <a href="gst notice.html">Read More →</a>
+        </div>
+
+        <div class="blog-card fade up">
+            <h3>TDS Update 2026</h3>
+
+            <hr>
+
+            <ul>
+                <li>Form 121 replaces 15G & 15H.</li>
+                <li>Latest TDS filing changes.</li>
+            </ul>
+
+            <hr>
+
+            <a href="121 rep15gh.html">Read More →</a>
+        </div>
+
+        <div class="blog-card fade up">
+            <h3>GSTN Important Update</h3>
+
+            <hr>
+
+            <ul>
+                <li>Appeal pre-deposit modifications.</li>
+                <li>Changes in GSTR-3B interest rules.</li>
+            </ul>
+
+            <hr>
+
+            <a href="gstn update.html">Read More →</a>
+        </div>
+
+        <div class="blog-card fade up">
+            <h3>GSTR-1 Filing Guide</h3>
+
+            <hr>
+
+            <ul>
+                <li>Step-by-step filing process.</li>
+                <li>Avoid common GST filing mistakes.</li>
+            </ul>
+
+            <hr>
+
+            <a href="Gstr1 easily.html">Read More →</a>
+        </div>
+        <div class="blog-card fade up">
+            <h3>GST Appeals with NIL Demand Orders</h3>
+
+            <hr>
+
+            <ul>
+                <li>Challenges in filing GST appeals.</li>
+                <li>Steps to resolve NIL demand order issues.</li>
+            </ul>
+
+            <hr>
+
+            <a href="Gst NIL.html">Read More →</a>
+        </div>
+        <div class="blog-card fade up">
+            <h3>GST Revenue Collection Update</h3>
+
+            <hr>
+
+            <ul>
+                <li>March 2026 GST collection highlights</li>
+                <li>Analysis of revenue growth trends.</li>
+            </ul>
+
+            <hr>
+
+            <a href="gst revenue.html">Read More →</a>
+        </div>
+        <div class="blog-card fade up">
+        <h3>Withdrawal Under GST Rule 14A</h3>
+
+        <hr>
+
+        <ul>
+            <li>Online withdrawal facility explained.</li>
+            <li>Eligibility, timelines and compliance process.</li>
+        </ul>
+
+        <hr>
+
+        <a href="gst reg32.html">Read More →</a>
+    </div>
+    <div class="blog-card fade up">
+        <h3>Pre-Deposit Payment for GST Appeals</h3>
+
+        <hr>
+
+        <ul>
+            <li>Guidelines for appellate authority filings.</li>
+            <li>Understanding DRC-03 pre-deposit process.</li>
+        </ul>
+
+        <hr>
+
+        <a href="gst appeal.html">Read More →</a>
+    </div>
+
+</div>
+
+    </div>
+    
+
+</section>
+
+</section>
+</section>
+<style>
+  /* ===========================
+   RECENT BLOGS SECTION
+=========================== */
+
+.recent-blogs-section{
+
+    max-width:1400px;
+
+    margin:auto;
+
+    padding:65px 40px;
+
+    display:flex;
+
+    gap:55px;
+
+    align-items:flex-start;
+}
+
+/* ===========================
+   LEFT SIDE
+=========================== */
+
+.blogs-left{
+
+    width:35%;
+
+    position:sticky;
+
+    top:120px;
+
+    align-self:flex-start;
+
+    height:fit-content;
+}
+
+.blogs-tag{
+
+    display:inline-block;
+
+    padding:10px 18px;
+
+    border:1px solid #e5e7eb;
+
+    border-radius:10px;
+
+    font-size:14px;
+
+    font-weight:600;
+
+    color:#334155;
+
+    background:#fff;
+}
+
+.blogs-left h2{
+
+    margin:15px 0 15px;
+
+    font-size:40px;
+
+    line-height:1.2;
+
+    font-weight:600;
+
+    color:#111827;
+}
+
+.blogs-left p{
+
+    font-size:19px;
+
+    line-height:1.5;
+
+    color:revert;
+
+    margin-bottom:20px;
+}
+
+/* ===========================
+   BUTTONS
+=========================== */
+
+.blogs-btns{
+
+    display:flex;
+
+    gap:18px;
+
+    flex-wrap:wrap;
+}
+
+.blog-btn-primary{
+
+    text-decoration:none;
+
+    background:#2563eb;
+
+    color:#fff;
+
+    padding:15px 28px;
+
+    border-radius:12px;
+
+    font-weight:600;
+
+    transition:.3s;
+}
+
+.blog-btn-primary:hover{
+
+    transform:translateY(-3px);
+}
+
+.blog-btn-outline{
+
+    text-decoration:none;
+
+    border:2px solid #2563eb;
+
+    color:#2563eb;
+
+    padding:15px 28px;
+
+    border-radius:12px;
+
+    font-weight:600;
+
+    transition:.3s;
+}
+
+.blog-btn-outline:hover{
+
+    background:#2563eb;
+
+    color:#fff;
+}
+
+/* ===========================
+   RIGHT SIDE
+=========================== */
+
+.blogs-right{
+
+    width:65%;
+
+    display:grid;
+
+    grid-template-columns:repeat(2,1fr);
+
+    gap:20px;
+}
+
+/* ===========================
+   BLOG CARDS
+=========================== */
+
+.blog-card{
+
+    background:#fff;
+
+    border:1px solid #e5e7eb;
+
+    border-radius:24px;
+
+    padding:30px;
+
+    min-height:260px;
+
+    transition:.35s ease;
+}
+
+.blog-card:hover{
+
+    transform:translateY(-8px);
+
+    box-shadow:0 20px 50px rgba(0,0,0,.08);
+}
+
+.blog-card h3{
+
+    font-size:28px;
+
+    font-weight:600;
+
+    color:#111827;
+
+    margin-bottom:15px;
+}
+
+.blog-card hr{
+
+    border:none;
+
+    border-top:1px dashed #d1d5db;
+
+    margin:20px 0;
+}
+
+.blog-card ul{
+
+    padding-left:20px;
+}
+
+.blog-card li{
+
+    margin-bottom:14px;
+
+    color:revert;
+
+    line-height:1.6;
+}
+
+.blog-card a{
+
+    text-decoration:none;
+
+    color:#111827;
+
+    font-weight:600;
+
+    transition:.3s;
+}
+
+.blog-card a:hover{
+
+    color:#2563eb;
+}
+
+/* ===========================
+   RESPONSIVE
+=========================== */
+
+@media(max-width:991px){
+
+    .recent-blogs-section{
+
+        flex-direction:column;
+    }
+
+    .blogs-left,
+    .blogs-right{
+
+        width:100%;
+    }
+
+    .blogs-left{
+
+        position:relative;
+
+        top:0;
+    }
+
+    .blogs-right{
+
+        grid-template-columns:1fr;
+    }
+
+    .blogs-left h2{
+
+        font-size:42px;
+    }
+}
+.reveal-left,
+.reveal-right{
+    opacity:0;
+    transition:all 0.8s ease;
+}
+
+.reveal-left{
+    transform:translateX(-100px);
+}
+
+.reveal-right{
+    transform:translateX(100px);
+}
+
+.reveal-active{
+    opacity:1;
+    transform:translateX(0);
+}
+.blog-card:nth-child(1){transition-delay:.1s;}
+.blog-card:nth-child(2){transition-delay:.2s;}
+.blog-card:nth-child(3){transition-delay:.3s;}
+.blog-card:nth-child(4){transition-delay:.4s;}
+.blog-card:nth-child(5){transition-delay:.5s;}
+.blog-card:nth-child(6){transition-delay:.6s;}
+.fade-up{
+    opacity:0;
+    transform:translateY(80px);
+
+    transition:
+    opacity 0.8s ease,
+    transform 0.8s ease;
+}
+
+.fade-up.visible{
+    opacity:1;
+    transform:translateY(0);
+}
+.fade-up{
+    opacity:0;
+    transform:translateY(80px);
+    transition:all .8s ease;
+}
+
+.fade-up.visible{
+    opacity:1;
+    transform:translateY(0);
+}
+.blog-card{
+    position: relative;
+    overflow: hidden;
+    transition: all 0.35s ease;
+}
+
+.blog-card::after{
+    content: "";
+    position: absolute;
+    left: 0;
+    bottom: 0;
+    width: 0;
+    height: 4px;
+    background: #2563eb;
+    transition: width 0.4s ease;
+}
+
+.blog-card:hover::after{
+    width: 100%;
+}
+
+.blog-card:hover{
+    transform: translateY(-8px);
+    box-shadow: 0 15px 35px rgba(37,99,235,.12);
+}
+.blog-card{
+    opacity: 0;
+    transform: translateY(60px);
+    transition: all 0.8s ease;
+}
+
+.blog-card.show{
+    opacity: 1;
+    transform: translateY(0);
+}
+.blog-card{
+    opacity:0;
+    transform:translateY(50px);
+    transition:all .8s ease;
+}
+
+.blog-card.show{
+    opacity:1;
+    transform:translateY(0);
+}
+</style>
+
+<!-- SECURITY -->
+<section class="section security-section">
+  <div class="section-inner">
+    <div class="text-center reveal">
+      <h2 class="section-title">Your Data is Safe with Us</h2>
+      <p class="section-sub">Enterprise-grade security built into every layer of CAdesk — so you can focus on your practice, not your data.</p>
+    </div>
+    <div class="security-slider">
+
+    <div class="security-track">
+
+        <!-- Card 1 -->
+        <div class="security-slide">
+            <div class="security-image">
+                <img src="fgf11.png" alt="">
+            </div>
+
+            <div class="security-content">
+                <h3>AWS Secured Server</h3>
+                <p>
+                    Exclusive databases and enterprise hosting keep
+                    your firm's data secure and protected.
+                </p>
+            </div>
+        </div>
+
+        <!-- Card 2 -->
+        <div class="security-slide">
+            <div class="security-image">
+                <img src="fgf9.png" alt="">
+            </div>
+
+            <div class="security-content">
+                <h3>SSL Certificate</h3>
+                <p>
+                    Secure HTTPS encryption protects all data
+                    transmissions between users and servers.
+                </p>
+            </div>
+        </div>
+
+        <!-- Card 3 -->
+        <div class="security-slide">
+            <div class="security-image">
+                <img src="fgf10.png" alt="">
+            </div>
+
+            <div class="security-content">
+                <h3>Disaster Recovery</h3>
+                <p>
+                    Redundant infrastructure ensures business continuity.
+                </p>
+            </div>
+        </div>
+
+        <!-- Card 4 -->
+        <div class="security-slide">
+            <div class="security-image">
+                <img src="fgf12.png" alt="">
+            </div>
+
+            <div class="security-content">
+                <h3>Two-Factor Authentication</h3>
+                <p>
+                    Enhanced login protection using OTP
+                    and authenticator verification.
+                </p>
+            </div>
+        </div>
+
+        <!-- Card 5 -->
+        <div class="security-slide">
+            <div class="security-image">
+                <img src="fgf13.png" alt="">
+            </div>
+
+            <div class="security-content">
+                <h3>Automated Backups</h3>
+                <p>
+                    Daily cloud backups keep your
+                    information secure and recoverable.
+                </p>
+            </div>
+        </div>
+
+        <!-- Card 6 -->
+        <div class="security-slide">
+            <div class="security-image">
+                <img src="fgf14.png" alt="">
+            </div>
+
+            <div class="security-content">
+                <h3>Data Ownership</h3>
+                <p>
+                    Maintain complete ownership and
+                    control of your firm's data.
+                </p>
+            </div>
+        </div>
+
+        <!-- Duplicate cards for infinite scroll -->
+        <div class="security-slide">
+            <div class="security-image">
+                <img src="fgf11.png" alt="">
+            </div>
+
+            <div class="security-content">
+                <h3>AWS Secured Server</h3>
+                <p>
+                    Exclusive databases and enterprise hosting keep
+                    your firm's data secure and protected.
+                </p>
+            </div>
+        </div>
+
+        <div class="security-slide">
+            <div class="security-image">
+                <img src="fgf9.png" alt="">
+            </div>
+
+            <div class="security-content">
+                <h3>SSL Certificate</h3>
+                <p>
+                    Secure HTTPS encryption protects all data
+                    transmissions between users and servers.
+                </p>
+            </div>
+        </div>
+
+    </div>
+
+</div>
+<!-- FAQ -->
+<section class="feature-accordion-section fade-section">
+
+    <div class="faq-main">
+
+        <!-- LEFT SIDE -->
+        <div class="faq-left">
+
+            <h2 class="faq-title">
+                Frequently Asked Questions
+            </h2>
+
+            <!-- FAQ 1 -->
+            <div class="faq-item">
+                <button class="faq-btn">
+                    <span>1. What is CAdesk and who is it for?</span>
+                    <i class="fas fa-chevron-down"></i>
+                </button>
+                <div class="faq-content">
+                    <p>
+                        CAdesk is an all-in-one practice management platform designed for Chartered Accountants, tax professionals, and accounting firms to manage compliance, clients, workflows, billing, and communication efficiently.
+                    </p>
+                </div>
+            </div>
+
+            <!-- FAQ 2 -->
+            <div class="faq-item">
+                <button class="faq-btn">
+                    <span>2. How does CAdesk help with GST reconciliation?</span>
+                    <i class="fas fa-chevron-down"></i>
+                </button>
+                <div class="faq-content">
+                    <p>
+                        CAdesk automatically fetches GST data, identifies mismatches, and generates reconciliation reports instantly, saving time and reducing manual effort.
+                    </p>
+                </div>
+            </div>
+
+            <!-- FAQ 3 -->
+            <div class="faq-item">
+                <button class="faq-btn">
+                    <span>3. Can I use CAdesk to communicate with clients?</span>
+                    <i class="fas fa-chevron-down"></i>
+                </button>
+                <div class="faq-content">
+                    <p>
+                        Yes. CAdesk offers client communication tools, WhatsApp integration, notifications, reminders, and document-sharing features.
+                    </p>
+                </div>
+            </div>
+
+            <!-- FAQ 4 -->
+            <div class="faq-item">
+                <button class="faq-btn">
+                    <span>4. Is my data secure with CAdesk?</span>
+                    <i class="fas fa-chevron-down"></i>
+                </button>
+                <div class="faq-content">
+                    <p>
+                        Absolutely. CAdesk uses encrypted cloud storage, SSL security, daily backups, and enterprise-grade security measures.
+                    </p>
+                </div>
+            </div>
+
+            <!-- FAQ 5 -->
+            <div class="faq-item">
+                <button class="faq-btn">
+                    <span>5. Can I access CAdesk from anywhere?</span>
+                    <i class="fas fa-chevron-down"></i>
+                </button>
+                <div class="faq-content">
+                    <p>
+                        Yes, you, your clients, and your employees can access CAdesk anytime, anywhere, with ease and convenience.
+                    </p>
+                </div>
+            </div>
+
+            <!-- FAQ 6 -->
+            <div class="faq-item">
+                <button class="faq-btn">
+                    <span>6. How is pricing structured?</span>
+                    <i class="fas fa-chevron-down"></i>
+                </button>
+                <div class="faq-content">
+                    <p>
+                        CAdesk provides flexible pricing plans tailored to individual practitioners, growing firms, and large enterprises.
+                    </p>
+                </div>
+            </div>
+
+            <!-- FAQ 7 -->
+            <div class="faq-item">
+                <button class="faq-btn">
+                    <span>7. Is CAdesk suitable for solo practitioners?</span>
+                    <i class="fas fa-chevron-down"></i>
+                </button>
+                <div class="faq-content">
+                    <p>
+                        Yes. CAdesk is designed for individual CAs as well as medium and large accounting firms.
+                    </p>
+                </div>
+            </div>
+
+            <!-- FAQ 8 -->
+            <div class="faq-item">
+                <button class="faq-btn">
+                    <span>8. Do I need technical expertise to use CAdesk?</span>
+                    <i class="fas fa-chevron-down"></i>
+                </button>
+                <div class="faq-content">
+                    <p>
+                        No. CAdesk features a simple and intuitive interface with onboarding support and training resources.
+                    </p>
+                </div>
+            </div>
+
+            <!-- FAQ 9 -->
+            <div class="faq-item">
+                <button class="faq-btn">
+                    <span>9. Can I migrate my existing data into CAdesk?</span>
+                    <i class="fas fa-chevron-down"></i>
+                </button>
+                <div class="faq-content">
+                    <p>
+                        Yes. Our migration team assists in importing client records, accounting data, and documents into the platform.
+                    </p>
+                </div>
+            </div>
+
+            <!-- FAQ 10 -->
+            <div class="faq-item">
+                <button class="faq-btn">
+                    <span>10. Is there a free trial available?</span>
+                    <i class="fas fa-chevron-down"></i>
+                </button>
+                <div class="faq-content">
+                    <p>
+                        Yes. CAdesk offers a free demo and trial so firms can explore all features before making a purchase decision.
+                    </p>
+                </div>
+            </div>
+
+        </div>
+        <!-- END faq-left -->
+
+
+        <!-- RIGHT SIDE IMAGE -->
+        <div class="faq-right">
+
+            <div class="faq-image-box">
+
+                <img src="hgh3.png"
+                     alt="CADesk FAQ">
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+<style>
+.faq-main{
+    display:flex;
+    justify-content:space-between;
+    align-items:center; /* centers image vertically */
+    gap:40px;
+    max-width:1400px;
+    margin:auto;
+}
+
+.faq-left{
+    width:58%;
+}
+
+.faq-right{
+    width:42%;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+}
+
+.faq-image-box{
+    position:sticky;
+    top:120px;
+    overflow:hidden;
+    border-radius:20px;
+    box-shadow:0 20px 40px rgba(0,0,0,.15);
+}
+
+.faq-image-box img{
+    width:100%;
+    transition:0.8s ease;
+}
+
+.faq-image-box:hover img{
+    transform:scale(1.08);
+}
+ .faq-section{
+    padding:60px 0;
+    background:#f5f7fa;
+}
+
+.faq-title{
+    text-align:center;
+    font-size:42px;
+    font-weight:600;
+    margin-bottom:20px;
+    color:#222;
+}
+
+.faq-item{
+    background:#fff;
+    border:1px solid #ddd;
+    margin-bottom:12px;
+    border-radius:6px;
+    overflow:hidden;
+}
+
+.faq-btn{
+    width:100%;
+    border:none;
+    background:#fff;
+    padding:18px 25px;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    cursor:pointer;
+    font-size:18px;
+    font-weight:600;
+    text-align:left;
+}
+
+.faq-btn i{
+    transition:.3s;
+}
+
+.faq-item.active i{
+    transform:rotate(180deg);
+}
+
+.faq-content{
+    max-height:0;
+    overflow:hidden;
+    transition:max-height .4s ease;
+}
+
+.faq-content p{
+    padding:20px 25px;
+    margin:0;
+    color:revert;
+    line-height:1.8;
+}
+@media(max-width:768px){
+
+    .faq-main{
+        flex-direction:column;
+        gap:25px;
+    }
+
+    .faq-left{
+        width:100%;
+    }
+
+    .faq-right{
+        width:100%;
+        order:-1;
+    }
+
+    .faq-image-box{
+        position:relative;
+        top:0;
+        width:100%;
+        max-width:350px;
+        margin:auto;
+    }
+
+    .faq-image-box img{
+        width:100%;
+        display:block;
+    }
+
+    .faq-title{
+        font-size:32px;
+        text-align:center;
+        margin-bottom:20px;
+    }
+
+    .faq-btn{
+        font-size:15px;
+        padding:16px;
+    }
+
+    .faq-btn span{
+        flex:1;
+        padding-right:10px;
+    }
+
+    .faq-content p{
+        padding:15px;
+        font-size:14px;
+        line-height:1.6;
+    }
+}
+</style>
+
+<section class="testimonial-section fade-up">
+
+    <div class="testimonial-container">
+
+        <div class="testimonial-image">
+            <img src="sgs5.png" alt="CA Client">
+        </div>
+
+        <div class="testimonial-content">
+
+            <span class="quote-icon">❞</span>
+
+            <p class="testimonial-text">
+                I've been using CAdesk for a while now, and it has completely changed
+                the way I work as a CA. Earlier, GST reconciliation on Excel used to
+                take hours, but with CAdesk the automatic matching makes it quick and simple.
+
+                The inbuilt WhatsApp feature has made client communication much easier
+                for our entire team, and storing files and documents is now hassle-free.
+
+                I also find the online and offline audit features very useful,
+                and managing audit reports, invoices, and payment collection has
+                become effortless. My team especially likes the task management
+                feature, which helps us stay consistent and organized.
+            </p>
+
+            <h4 class="recommend-text">
+                "I would strongly recommend every CA to use CAdesk and experience
+                the benefits it brings."
+            </h4>
+
+            <div class="client-info">
+
+                <img src="fgf1.png" alt="Company">
+
+                <div>
+                    <h3>CA Umapathi Desai</h3>
+                    <span>Umapathi Desai & Co - Bengaluru</span>
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+<style>
+    /* ===========================
+   TESTIMONIAL SECTION
+=========================== */
+
+.testimonial-section{
+    padding:80px 4%;
+    background:linear-gradient(135deg, rgb(27, 153, 147) 0%, rgb(156, 120, 90) 100%);
+    min-height:100vh;
+
+    display:flex;
+    align-items:center;
+
+    overflow:hidden;
+}
+
+.testimonial-container{
+    max-width:1400px;
+    width:100%;
+
+    margin:auto;
+
+    display:grid;
+    grid-template-columns:360px 1fr;
+    gap:24px;
+
+    height:550px; /* fixed height like screenshot */
+}
+
+/* IMAGE */
+
+.testimonial-image{
+    height:550px;
+    border-radius:24px;
+    overflow:hidden;
+}
+
+.testimonial-image img{
+    width:100%;
+    height:100%;
+    object-fit:cover;
+}
+
+.testimonial-image:hover img{
+    transform:scale(1.08);
+}
+
+/* CARD */
+
+.testimonial-content{
+
+    height:550px;
+
+    background:#e18a49;
+
+    border-radius:24px;
+
+    padding:50px 50px;
+
+    display:flex;
+    flex-direction:column;
+}
+
+.quote-icon{
+    font-size:45px;
+    color: #fbbf24;
+    opacity: 1;
+    margin-bottom:0px;
+    display:block;
+}
+
+.testimonial-text{
+
+    font-size:19px;
+
+    line-height:1.6;
+
+    color:whitesmoke;
+
+    font-style: normal;
+
+    margin-top:10px;
+
+    flex:1;
+
+    overflow:auto;
+
+    padding-right:5px;
+}
+
+/* Hide scrollbar */
+
+.testimonial-text::-webkit-scrollbar{
+    width:0;
+}
+
+.recommend-text{
+    font-size:19px;
+    font-style:italic;
+    font-weight:500;
+    margin-bottom:15px;
+    color:whitesmoke;
+}
+
+.client-info{
+
+    margin-top:auto;
+
+    display:flex;
+    align-items:center;
+    gap:0px;
+}
+
+.client-info img{
+    width:120px;
+    height:85px;
+    object-fit:contain;
+}
+
+.client-info h3{
+    font-size:22px;
+    margin-bottom:5px;
+    color:whitesmoke;
+}
+
+.client-info span{
+    color:#fbbf24;
+    font-size:16px;
+}
+
+/* ACTIVE ANIMATION */
+
+.testimonial-image,
+.testimonial-content{
+    opacity:0;
+}
+
+.testimonial-image{
+    transform:translateX(-100px);
+    transition:1s ease;
+}
+
+.testimonial-content{
+    transform:translateX(100px);
+    transition:1s ease .3s;
+}
+
+.testimonial-section.show .testimonial-image{
+    opacity:1;
+    transform:translateX(0);
+}
+
+.testimonial-section.show .testimonial-content{
+    opacity:1;
+    background: radial-gradient(circle at center, rgba(59, 130, 246, .20), transparent 55%), linear-gradient(90deg, #020817, #0b1734, #162746);
+    transform:translateX(0);
+}
+
+@media(min-width:1200px){
+
+    .testimonial-container{
+        height:520px;
+    }
+
+    .testimonial-image,
+    .testimonial-content{
+        height:520px;
+    }
+
+    .testimonial-text{
+        font-size:18px;
+    }
+}
+
+/* MOBILE */
+
+@media(max-width:991px){
+
+    .testimonial-section{
+        min-height:auto;
+        padding:70px 20px;
+    }
+
+    .testimonial-container{
+        grid-template-columns:1fr;
+        height:auto;
+    }
+
+    .testimonial-image,
+    .testimonial-content{
+        height:auto;
+    }
+}
+</style>
+<script>
+document.addEventListener("DOMContentLoaded",()=>{
+
+    const sections =
+    document.querySelectorAll(".fade-up");
+
+    const observer =
+    new IntersectionObserver((entries)=>{
+
+        entries.forEach((entry)=>{
+
+            if(entry.isIntersecting){
+                entry.target.classList.add("show");
+            }
+
+        });
+
+    },{
+        threshold:0.2
+    });
+
+    sections.forEach((section)=>{
+        observer.observe(section);
+    });
+
+});
+</script>
+<!-- CONTACT -->
+<section id="contact" class="contact-aura-section fade-contact">
+
+    <div class="contact-left">
+
+        <span class="contact-tag">CONTACT</span>
+
+        <h2>
+            We'd Love To Hear From You
+        </h2>
+
+        <p>
+            Get in touch with our experts to simplify your
+            CA practice with automation and smart workflows.
+        </p>
+
+        <div class="contact-details">
+
+            <div class="contact-item">
+                <div class="contact-icon">
+                    <i class="fas fa-phone"></i>
+                </div>
+
+                <div>
+                    <span>Call Us</span>
+                    <h4>+91 8095578899</h4>
+                </div>
+            </div>
+
+            <div class="contact-item">
+                <div class="contact-icon">
+                    <i class="fas fa-envelope"></i>
+                </div>
+
+                <div>
+                    <span>Email</span>
+                    <h4 class="contact-email">
+                        contact@techkshetrainfo.com
+                    </h4>
+                </div>
+            </div>
+
+            <div class="contact-item">
+                <div class="contact-icon">
+                    <i class="fas fa-location-dot"></i>
+                </div>
+
+                <div>
+                    <span>Office Address</span>
+                    <h4>
+                        #24, 2nd Floor, GR Pristine,
+                        Kathriguppe Main Road,
+                        Bengaluru - 560085
+                    </h4>
+                </div>
+            </div>
+
+        </div>
+
+    </div>
+
+    <div class="contact-form-card">
+
+        <form>
+
+            <div class="form-grid">
+
+                <div class="field">
+                    <label>FULL NAME</label>
+                    <input type="text" placeholder="Enter your name">
+                </div>
+
+                <div class="field">
+                    <label>EMAIL</label>
+                    <input type="email" placeholder="Enter your email">
+                </div>
+
+            </div>
+
+            <div class="field">
+                <label>CONTACT</label>
+                <input type="text" placeholder="Enter your contact number">
+            </div>
+
+            <div class="field">
+                <label>MESSAGE</label>
+                <textarea placeholder="Tell us about your requirements..."></textarea>
+            </div>
+
+            <button class="send-btn">
+                Submit Inquiry
+                <i class="fas fa-arrow-right"></i>
+            </button>
+
+            <p class="privacy-note">
+                We reply within 24 hours • Your details stay private
+            </p>
+
+        </form>
+
+    </div>
+
+</section>
+<style>
+    /* ==========================
+   CONTACT AURA SECTION
+========================== */
+
+.contact-aura-section{
+
+    max-width:1400px;
+    margin:auto;
+
+    padding:65px 4%;
+
+    display:grid;
+    grid-template-columns:1fr 620px;
+    gap:30px;
+
+    align-items:center;
+
+    background:radial-gradient(circle at center, rgba(59, 130, 246, .20), transparent 55%), linear-gradient(90deg, #020817, #0b1734, #162746);
+    border-radius:0px;
+
+    overflow:hidden;
+}
+
+/* LEFT */
+
+.contact-tag{
+
+    color:#fbbf24;
+    font-size:14px;
+    font-weight: 601;
+    letter-spacing:3px;
+}
+
+.contact-left h2{
+
+    font-size:34px;
+    line-height:1.05;
+    margin:10px 0;
+
+    color:whitesmoke;
+    font-weight:601;
+
+    max-width:650px;
+}
+
+.contact-left p{
+
+    font-size:19px;
+    line-height:1.6;
+    color:whitesmoke;
+
+    max-width:600px;
+
+    margin-bottom:20px;
+}
+
+.contact-details{
+
+    display:flex;
+    flex-direction:column;
+    gap:25px;
+}
+
+.contact-item{
+    display:flex;
+    align-items:flex-start;
+    gap:20px;
+}
+
+.contact-item div:last-child{
+    max-width:350px;
+}
+
+.contact-item h4{
+    margin-top:0px;
+    font-size:18px;
+    line-height:1.6;
+    font-weight:601;
+    color:whitesmoke;
+}
+
+.contact-icon{
+
+    width:51px;
+    height:51px;
+
+    border-radius:50%;
+
+    background:#e58942;
+
+    color:#fff;
+
+    display:flex;
+    align-items:center;
+    justify-content:center;
+
+    font-size:20px;
+}
+
+.contact-item span{
+
+    font-size:16px;
+    font-weight: 601;
+    letter-spacing: 1px;
+    color:#fbbf24;
+}
+
+/* RIGHT CARD */
+
+.contact-form-card{
+
+    background:linear-gradient(135deg, #073c87, #050505);
+
+    border-radius:35px;
+
+    padding:35px;
+
+    border:1px solid rgba(59, 130, 246, .20);
+
+    box-shadow:
+    0 25px 60px rgba(0,0,0,.08);
+}
+
+.form-grid{
+
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:15px;
+}
+
+.field{
+
+    margin-bottom:10px;
+}
+
+.field label{
+
+    display:block;
+
+    margin-bottom:5px;
+
+    color:#fbbf24;
+
+    font-size:13px;
+
+    letter-spacing:1px;
+
+    font-weight:601;
+}
+
+.field input,
+.field textarea{
+
+    width:100%;
+
+    border:none;
+
+    outline:none;
+
+    background:whitesmoke;
+
+    border-radius:18px;
+
+    padding:17px 20px;
+
+    font-size:16px;
+}
+
+.field textarea{
+
+    height:150px;
+    resize:none;
+}
+
+.send-btn{
+
+    width:100%;
+
+    height:56px;
+
+    border:none;
+
+    border-radius:50px;
+
+    cursor:pointer;
+
+    background:linear-gradient(90deg, #00bcd4, #4f46e5, #9333ea);
+
+    color:white;
+
+    font-size:20px;
+    font-weight:600;
+
+    transition:.4s;
+}
+
+.send-btn:hover{
+
+    transform:translateY(-3px);
+}
+
+.send-btn i{
+
+    margin-left:10px;
+}
+
+.privacy-note{
+
+    text-align:center;
+
+    margin-top:10px;
+
+    color:whitesmoke;
+}
+
+/* SCROLL EFFECT */
+
+.fade-contact{
+
+    opacity:0;
+    transform:translateY(100px);
+
+    transition:1.2s ease;
+}
+
+.fade-contact.show{
+
+    opacity:1;
+    transform:translateY(0);
+}
+
+.contact-left{
+
+    opacity:0;
+    transform:translateX(-80px);
+
+    transition:1s ease .2s;
+}
+
+.contact-form-card{
+
+    opacity:0;
+    transform:translateX(80px);
+
+    transition:1s ease .4s;
+}
+
+.fade-contact.show .contact-left{
+
+    opacity:1;
+    transform:translateX(0);
+}
+
+.fade-contact.show .contact-form-card{
+
+    opacity:1;
+    transform:translateX(0);
+}
+
+/* RESPONSIVE */
+
+@media (max-width:768px){
+
+    .contact-aura-section{
+        grid-template-columns:1fr;
+        padding:50px 20px;
+    }
+
+    .contact-form-card{
+        width:100%;
+        max-width:100%;
+    }
+
+    .contact-left{
+        width:100%;
+    }
+
+    .contact-left h2{
+        font-size:34px;
+        line-height:1.2;
+    }
+
+    .contact-item h4{
+        font-size:18px;
+        line-height:1.5;
+        word-break:break-word;
+    }
+
+    .contact-item span{
+        font-size:14px;
+    }
+}
+
+</style>
+<script>
+document.addEventListener("DOMContentLoaded",()=>{
+
+    const contactSection =
+    document.querySelector(".fade-contact");
+
+    const observer =
+    new IntersectionObserver((entries)=>{
+
+        entries.forEach((entry)=>{
+
+            if(entry.isIntersecting){
+                entry.target.classList.add("show");
+            }
+
+        });
+
+    },{
+        threshold:0.15
+    });
+
+    observer.observe(contactSection);
+
+});
+</script>
+<!-- CTA -->
+<section class="cta-section">
+  <h2>Ready to Transform Your CA Practice?</h2>
+  <p>Join 500+ CA firms already using CAdesk to work smarter, faster, and more accurately.</p>
+  <div class="cta-actions">
+    <a href="signup.html" class="btn-white" style="padding:14px 28px;font-size:16px;">Start Free Trial →</a>
+    <a href="#" data-modal="demo" class="btn-ghost">Book a Demo <i class="fas fa-calendar-check"></i></a>
+  </div>
+</section>
+<!-- DEMO MODAL -->
+<div id="demoModal" style="display:none;position:fixed;inset:0;z-index:10000;background:rgba(0,0,0,0.6);backdrop-filter:blur(8px);align-items:center;justify-content:center;padding:20px;">
+  <div style="background:white;border-radius:24px;padding:40px;max-width:500px;width:100%;max-height:90vh;overflow-y:auto;position:relative;">
+    <button id="closeModal" style="position:absolute;top:16px;right:16px;background:var(--surface);border:none;width:36px;height:36px;border-radius:10px;cursor:pointer;font-size:18px;">✕</button>
+    <div class="tag"><i class="fas fa-calendar-check"></i> Book a Demo</div>
+    <h2 style="font-family:'Poppins',sans-serif;font-weight:600;font-size:1.8rem;margin:10px 0 0px;">Schedule Your Demo</h2>
+    <p style="color:var(--muted);margin-bottom:20px;">Fill in your details and our team will reach out to set up a personalized demo.</p>
+    <form>
+      <div class="form-group"><label>Full Name</label><input type="text" placeholder="Your full name" required></div>
+      <div class="form-group"><label>Email</label><input type="email" placeholder="Your email address" required></div>
+      <div class="form-group"><label>Phone</label><input type="tel" placeholder="Your phone number" maxlength="10" required></div>
+      <button type="submit" class="form-submit" onclick="alert('Thank you! We will contact you soon.');document.getElementById('demoModal').style.display='none';">Schedule Demo <i class="fas fa-arrow-right"></i></button>
+    </form>
+  </div>
+</div>
+<style>
+    #scrollTopBtn{
+    position:fixed;
+    bottom:95px; /* Above your chat button */
+    right:15px;
+
+    width:65px;
+    height:65px;
+
+    border:none;
+    border-radius:50%;
+
+    background:#2b2b2b;
+    color:white;
+
+    font-size:22px;
+    cursor:pointer;
+
+    display:flex;
+    align-items:center;
+    justify-content:center;
+
+    box-shadow:0 5px 20px rgba(0,0,0,.15);
+
+    opacity:0;
+    visibility:hidden;
+
+    transition:.4s ease;
+
+    z-index:9999;
+}
+
+#scrollTopBtn:hover{
+    transform:translateY(-4px);
+    background: #2b2b2b;
+    box-shadow:0 10px 25px rgba(79,70,229,.25);
+}
+
+#scrollTopBtn.show{
+    opacity:1;
+    visibility:visible;
+}
+@media(max-width:768px){
+
+    #scrollTopBtn{
+        width:45px;
+        height:45px;
+
+        right:15px;
+        bottom:80px;
+    }
+}
+</style>
+
+<script>
+// Progress bar
+window.addEventListener('scroll', () => {
+  const scrolled = (window.scrollY / (document.documentElement.scrollHeight - window.innerHeight)) * 100;
+  document.getElementById('progress-bar').style.width = scrolled + '%';
+  document.getElementById('navbar').classList.toggle('scrolled', window.scrollY > 20);
+});
+
+// Reveal on scroll
+const observer = new IntersectionObserver((entries) => {
+  entries.forEach(e => { if (e.isIntersecting) e.target.classList.add('visible'); });
+}, { threshold: 0.15 });
+document.querySelectorAll('.reveal,.reveal-left,.reveal-right').forEach(el => observer.observe(el));
+
+// FAQ
+document.querySelectorAll('.faq-q').forEach(q => {
+  q.addEventListener('click', () => {
+    const item = q.parentElement;
+    const wasOpen = item.classList.contains('open');
+    document.querySelectorAll('.faq-item').forEach(i => i.classList.remove('open'));
+    if (!wasOpen) item.classList.add('open');
+  });
+});
+
+// Mobile menu
+const mobileBtn = document.getElementById('mobileMenuBtn');
+const mobileMenu = document.getElementById('mobileMenu');
+mobileBtn.addEventListener('click', () => {
+  mobileMenu.classList.toggle('open');
+  mobileBtn.innerHTML = mobileMenu.classList.contains('open') ? '<i class="fas fa-times"></i>' : '<i class="fas fa-bars"></i>';
+});
+document.querySelectorAll('#mobileMenu a').forEach(a => a.addEventListener('click', () => {
+  mobileMenu.classList.remove('open');
+  mobileBtn.innerHTML = '<i class="fas fa-bars"></i>';
+}));
+
+// Demo modal
+const modal = document.getElementById('demoModal');
+document.querySelectorAll('[data-modal="demo"]').forEach(btn => {
+  btn.addEventListener('click', e => { e.preventDefault(); modal.style.display = 'flex'; });
+});
+document.getElementById('closeModal').addEventListener('click', () => { modal.style.display = 'none'; });
+modal.addEventListener('click', e => { if (e.target === modal) modal.style.display = 'none'; });
+
+// Contact form
+document.getElementById('contactForm').addEventListener('submit', e => {
+  e.preventDefault();
+  alert('Thank you for reaching out! We will get back to you within 24 hours.');
+  e.target.reset();
+});
+</script>
+<script>
+const faqBtns =
+document.querySelectorAll(".faq-btn");
+
+faqBtns.forEach(btn=>{
+
+    btn.addEventListener("click",()=>{
+
+        const item =
+        btn.parentElement;
+
+        document.querySelectorAll(".faq-item")
+        .forEach(other=>{
+
+            if(other !== item){
+
+                other.classList.remove("active");
+
+                other.querySelector(".faq-content")
+                .style.maxHeight = null;
+            }
+
+        });
+
+        item.classList.toggle("active");
+
+        const content =
+        item.querySelector(".faq-content");
+
+        if(item.classList.contains("active")){
+
+            content.style.maxHeight =
+            content.scrollHeight + "px";
+
+        }else{
+
+            content.style.maxHeight = null;
+        }
+
+    });
+
+});
+
+</script>
+<script>
+
+const scrollBtn =
+document.getElementById("scrollTopBtn");
+
+/* Show button only after scrolling */
+
+window.addEventListener("scroll",()=>{
+
+    if(window.scrollY > 300){
+
+        scrollBtn.classList.add("show");
+
+    }else{
+
+        scrollBtn.classList.remove("show");
+
+    }
+
+});
+
+/* Scroll to top when clicked */
+
+scrollBtn.addEventListener("click",()=>{
+
+    window.scrollTo({
+        top:0,
+        behavior:"smooth"
+    });
+
+});
+
+</script>
+<script>
+document.addEventListener("DOMContentLoaded", function () {
+
+    const cards = document.querySelectorAll(".blog-card");
+
+    const observer = new IntersectionObserver(function(entries) {
+
+        entries.forEach(function(entry) {
+
+            if (entry.isIntersecting) {
+                entry.target.classList.add("show");
+            }
+
+        });
+
+    }, {
+        threshold: 0.15
+    });
+
+    cards.forEach(function(card) {
+        observer.observe(card);
+    });
+
+});
+</script>
+<script>
+
+document.addEventListener("DOMContentLoaded", function(){
+
+    const allowBtn =
+    document.getElementById("allowCookies");
+
+    const denyBtn =
+    document.getElementById("denyCookies");
+
+    const settingsBtn =
+    document.getElementById("cookieSettings");
+
+    /* Show banner every page load */
+    document.getElementById("cookieBanner")
+    .style.display = "block";
+
+    allowBtn.addEventListener("click", function(){
+
+        allowBtn.classList.add("active");
+        denyBtn.classList.remove("active");
+
+        console.log("Cookies Accepted");
+
+        setTimeout(()=>{
+            document.getElementById("cookieBanner").style.display="none";
+        },800);
+
+    });
+
+    denyBtn.addEventListener("click", function(){
+
+        denyBtn.classList.add("active");
+        allowBtn.classList.remove("active");
+
+        console.log("Cookies Denied");
+
+        setTimeout(()=>{
+            document.getElementById("cookieBanner").style.display="none";
+        },800);
+
+    });
+
+    settingsBtn.addEventListener("click", function(){
+
+        alert(
+        "Cookie Settings:\n\n" +
+        "• Necessary Cookies\n" +
+        "• Analytics Cookies\n" +
+        "• Personalization Cookies\n" +
+        "• Marketing Cookies"
+        );
+
+    });
+
+});
+</script>
+<!-- Cookie Banner -->
+<div id="cookieBanner" class="cookie-banner">
+    <div class="cookie-content">
+        <p>
+            We use cookies to improve your experience on CAdesk, analyze website usage,
+            personalize content, and provide secure access to GST reconciliation,
+            audit management, task tracking, file organization, and client management features.
+            By accepting cookies, you'll enjoy a smoother and more personalized experience.
+            Necessary cookies are required for core platform functionality and cannot be disabled.
+            For more information, please review our
+            <a href="#">Cookie Policy</a>.
+        </p>
+
+        <div class="cookie-actions">
+            <button id="allowCookies" class="cookie-btn allow-btn">
+                Allow all cookies
+            </button>
+
+            <button id="denyCookies" class="cookie-btn deny-btn">
+                Deny all
+            </button>
+
+            <button id="cookieSettings" class="cookie-settings">
+                Cookie settings
+            </button>
+        </div>
+    </div>
+</div>
+<style>
+    /* =========================
+   COOKIE BANNER
+========================= */
+
+.cookie-banner{
+    position:fixed;
+    bottom:0;
+    left:0;
+    width:100%;
+    background:#f5f5f5;
+    border-top:1px solid #ddd;
+    padding:18px 40px;
+    z-index:99999;
+    box-shadow:0 -5px 20px rgba(0,0,0,.08);
+}
+
+.cookie-content{
+    max-width:1400px;
+    margin:auto;
+}
+
+.cookie-content p{
+    font-size:15px;
+    line-height:1.8;
+    color:#222;
+    margin-bottom:18px;
+}
+
+.cookie-content a{
+    color:#3b82f6;
+    text-decoration:none;
+}
+
+.cookie-actions{
+    display:flex;
+    gap:12px;
+    flex-wrap:wrap;
+}
+
+.cookie-btn{
+    border:none;
+    cursor:pointer;
+    font-size:16px;
+    font-weight:600;
+    padding:14px 24px;
+    border-radius:40px;
+    transition:.3s ease;
+}
+
+/* Default State */
+.allow-btn{
+    background:#111;
+    color:#fff;
+}
+
+.deny-btn{
+    background:#fff;
+    color:#111;
+    border:1px solid #111;
+}
+
+.cookie-settings{
+    background:none;
+    border:none;
+    font-size:16px;
+    font-weight:600;
+    cursor:pointer;
+    border-bottom:2px solid #222;
+    padding:0;
+}
+
+/* Hover Effects */
+.allow-btn:hover{
+    background:#d8c1f7;
+    color:#111;
+}
+
+.deny-btn:hover{
+    background:#d8c1f7;
+    border-color:#d8c1f7;
+}
+
+.cookie-settings:hover{
+    color:#7c3aed;
+    border-color:#7c3aed;
+}
+
+/* Clicked State */
+.cookie-btn.active{
+    background:#d8c1f7 !important;
+    color:#111 !important;
+    border-color:#d8c1f7 !important;
+}
+
+@media(max-width:768px){
+
+    .cookie-banner{
+        padding:20px;
+    }
+
+    .cookie-actions{
+        flex-direction:column;
+        align-items:flex-start;
+    }
+
+    .cookie-btn{
+        width:100%;
+    }
+}
+</style>
+<script>
+
+document.addEventListener("DOMContentLoaded", () => {
+
+    const accordionItems =
+    document.querySelectorAll(".accordion-item");
+
+    accordionItems.forEach(item => {
+
+        const btn =
+        item.querySelector(".accordion-btn");
+
+        btn.addEventListener("click", () => {
+
+            accordionItems.forEach(other => {
+
+                if(other !== item){
+
+                    other.classList.remove("active");
+
+                    const otherContent =
+                    other.querySelector(".accordion-content");
+
+                    otherContent.style.maxHeight = null;
+
+                }
+
+            });
+
+            item.classList.toggle("active");
+
+            const content =
+            item.querySelector(".accordion-content");
+
+            if(item.classList.contains("active")){
+
+                content.style.maxHeight =
+                content.scrollHeight + "px";
+
+            }else{
+
+                content.style.maxHeight = null;
+
+            }
+
+        });
+
+    });
+
+    /* First Open */
+
+    const firstContent =
+    document.querySelector(
+    ".accordion-item.active .accordion-content"
+    );
+
+    if(firstContent){
+
+        firstContent.style.maxHeight =
+        firstContent.scrollHeight + "px";
+
+    }
+
+    /* Scroll Animation */
+
+    const observer =
+    new IntersectionObserver((entries) => {
+
+        entries.forEach((entry) => {
+
+            if(entry.isIntersecting){
+
+                entry.target.classList.add("show");
+
+            }
+
+        });
+
+    }, {
+        threshold: 0.15
+    });
+
+    document
+    .querySelectorAll(".fade-section")
+    .forEach((el) => observer.observe(el));
+
+});
+
+</script>
+
+</body>
+</html>
+<!-- FOOTER -->
+<footer>
+  <div class="footer-inner">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <div class="footer-logo">
+    <img src="fgf1.png" alt="CAdesk Logo" class="footer-logo-img">
+      </div>
+        <p>The all-in-one practice management platform for Chartered Accountants across India. Automate, organize, and grow your CA firm.</p>
+        <div class="footer-social">
+          <a href="https://www.instagram.com/techkshetra.info/"><i class="fab fa-instagram"></i></a>
+          <a href="https://www.facebook.com/techkshetrainfo/"><i class="fab fa-facebook-f"></i></a>
+          <a href="https://www.youtube.com/playlist?list=PL9jWx2mKzZwmXc3O11tc3kMQ0s-CgnImi"><i class="fab fa-youtube"></i></a>
+          <a href="https://www.linkedin.com/company/techkshetra-info-solutions-pvt-ltd"><i class="fab fa-linkedin-in"></i></a>
+        </div>
+      </div>
+      <div class="footer-col">
+        <h4>Features</h4>
+        <ul>
+          <li><a href="gst.html">GST Reconciliation</a></li>
+          <li><a href="file.html">File Organizer</a></li>
+          <li><a href="whatsapp.html">WhatsApp Connect</a></li>
+          <li><a href="audit.html">Audit Management</a></li>
+          <li><a href="task.html">Task Management</a></li>
+          <li><a href="billing.html">Automated Billing</a></li>
+          <li><a href="service.html">Service Request</a></li>
+          <li><a href="digital.html">Digital Presence</a></li>
+          <li><a href="mobile.html">Mobile App</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Company</h4>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="pricing.html">Pricing</a></li>
+          <li><a href="blog.html">Blog</a></li>
+          <li><a href="terms.html">Terms and Conditions</a></li>
+          <li><a href="privacy.html">Privacy Policy</a></li>
+          <li><a href="#contact">Contact Us</a></li>
+        </ul>
+        <h4 style="margin-top:24px;">Products</h4>
+        <ul>
+          <li><a href="https://savsoftquiz.com/Savsoft/">Savsoft Quiz</a></li>
+          <li><a href="https://attendify.ai/">Attendify</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Contact</h4>
+        <div class="footer-contact-item"><i class="fas fa-phone-alt"></i><span>+91 8095578899</span></div>
+        <div class="footer-contact-item"><i class="fas fa-envelope"></i><span>contact@techkshetrainfo.com</span></div>
+        <div class="footer-contact-item"><i class="fas fa-map-marker-alt"></i><span>#24, 2nd Floor, GR Pristine, Kathriguppe Main Road, Bengaluru - 560085</span></div>
+        <a href="https://cadesk.ai/public/CAdesk_Brochure_2026_Final.pdf" style="display:inline-flex;align-items:center;gap:8px;background:rgba(255,255,255,0.08);border-radius:10px;padding:10px 16px;color:rgba(255,255,255,0.7);text-decoration:none;font-size:14px;margin-top:16px;transition:all .2s;" onmouseover="this.style.background='rgba(37,99,235,0.3)';this.style.color='white';" onmouseout="this.style.background='rgba(255,255,255,0.08)';this.style.color='rgba(255,255,255,0.7)';">
+          <i class="fas fa-download"></i> Download Brochure
+        </a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2025 CAdesk. All rights reserved. Powered by <a href="https://techkshetrainfo.com/home/">TechKshetra Info Solutions Pvt. Ltd.</a></p>
+      <p><a href="privacy.html">Privacy Policy</a> · <a href="terms.html">Terms</a></p>
+    </div>
+  </div>
+</footer>

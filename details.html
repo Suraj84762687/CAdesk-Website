@@ -1,0 +1,610 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Accounting Practitioner Firm</title>
+
+<link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" rel="stylesheet">
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Poppins', sans-serif;
+}
+
+body{
+
+background:radial-gradient(circle at center, rgba(59, 130, 246, .20), transparent 55%), linear-gradient(90deg, #020817, #0b1734, #162746);
+
+height:100vh;
+
+display:flex;
+justify-content:center;
+align-items:center;
+
+padding:15px;
+overflow:hidden;
+}
+
+.auth-wrapper{
+
+width:100%;
+max-width:1350px;
+
+height:95vh;
+
+background:#081226;
+
+border-radius:24px;
+
+overflow:hidden;
+
+border:1px solid rgba(255,255,255,.05);
+
+box-shadow:
+0 20px 60px rgba(0,0,0,.45);
+
+display:flex;
+}
+
+/* LEFT SIDE */
+
+.left-panel{
+
+width:50%;
+
+position:relative;
+
+overflow:hidden;
+}
+
+.left-overlay{
+
+position:absolute;
+inset:0;
+
+background:
+linear-gradient(
+90deg,
+rgba(2,8,23,.20),
+rgba(2,8,23,.82));
+
+z-index:1;
+}
+
+.left-content{
+
+position:absolute;
+
+top:55px;
+left:55px;
+
+z-index:2;
+
+max-width:520px;
+}
+
+.left-content h1{
+
+font-size:40px;
+
+line-height:1.1;
+
+font-weight:600;
+
+color:white;
+
+margin-bottom:15px;
+}
+
+.team-image{
+
+width:100%;
+
+max-width:420px;
+
+border-radius:20px;
+
+overflow:hidden;
+
+margin-bottom:30px;
+
+box-shadow:
+0 15px 35px rgba(0,0,0,.35);
+}
+
+.team-image img{
+
+width:100%;
+display:block;
+}
+
+.bottom-text{
+
+font-size:25px;
+
+font-weight:300;
+
+color:white;
+}
+
+.status-card{
+
+position:absolute;
+
+left:35px;
+bottom:35px;
+
+display:flex;
+align-items:center;
+gap:10px;
+
+padding:12px 18px;
+
+background:rgba(0,0,0,.35);
+
+backdrop-filter:blur(10px);
+
+border-radius:12px;
+
+z-index:2;
+
+color:#fbbf24;
+}
+
+.dot{
+
+width:10px;
+height:10px;
+
+background:#22c55e;
+
+border-radius:50%;
+}
+
+/* RIGHT SIDE */
+
+.right-panel{
+
+    width:50%;
+
+    padding:40px 80px;
+
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+
+    position:relative;
+
+    background:
+    radial-gradient(circle at center,
+    rgba(59,130,246,.12),
+    transparent 60%);
+}
+
+.title{
+
+    font-size:24px;
+
+    font-weight:700;
+
+    text-align:center;
+
+    color:white;
+
+    margin-bottom:3px;
+}
+
+.subtitle{
+
+    text-align:center;
+
+    color:#94a3b8;
+
+    margin-bottom:25px;
+
+    font-size:17px;
+}
+
+.form-group{
+
+margin-bottom:10px;
+}
+
+.form-group label{
+
+display:block;
+
+margin-bottom:7px;
+
+color:white;
+
+font-weight:600;
+}
+
+.input-box{
+
+position:relative;
+}
+
+.input-box input,
+.input-box select{
+
+width:100%;
+
+height:55px;
+
+background:rgba(255,255,255,.04);
+
+border:1px solid rgba(255,255,255,.08);
+
+border-radius:12px;
+
+padding:0 18px;
+
+color:white;
+
+outline:none;
+
+font-size:15px;
+}
+
+.input-box i{
+
+position:absolute;
+
+right:18px;
+top:50%;
+
+transform:translateY(-50%);
+
+color:#94a3b8;
+}
+
+select option{
+
+background:#0f172a;
+color:white;
+}
+
+.checkbox{
+
+display:flex;
+
+align-items:center;
+
+gap:10px;
+
+margin:10px 0;
+
+color:white;
+}
+
+.checkbox a{
+
+color:#fbbf24;
+
+text-decoration:none;
+}
+
+.btn{
+
+width:100%;
+
+height:55px;
+
+border:none;
+
+border-radius:12px;
+
+cursor:pointer;
+
+font-size:18px;
+
+font-weight:600;
+
+color:white;
+
+background:
+linear-gradient(
+90deg,
+#00bcd4,
+#4f46e5,
+#9333ea);
+}
+
+.btn:hover{
+
+opacity:.95;
+}
+
+.footer{
+
+position:absolute;
+
+left:30px;
+right:30px;
+bottom:15px;
+
+display:flex;
+justify-content:space-between;
+
+font-size:13px;
+
+color:#64748b;
+}
+
+.footer a{
+
+color:#f59e0b;
+
+text-decoration:none;
+}
+
+/* MOBILE */
+
+@media(max-width:992px){
+
+body{
+
+height:auto;
+overflow:auto;
+}
+
+.auth-wrapper{
+
+flex-direction:column;
+
+height:auto;
+}
+
+.left-panel{
+
+width:100%;
+
+height:700px;
+}
+
+.right-panel{
+
+width:100%;
+
+padding:0px 25px 90px;
+}
+
+.left-content{
+
+left:25px;
+top:30px;
+}
+
+.left-content h1{
+
+font-size:38px;
+}
+
+.title{
+
+font-size:30px;
+}
+
+.footer{
+
+position:relative;
+
+margin-top:40px;
+
+left:0;
+right:0;
+}
+}
+#clientForm{
+    width:100%;
+    max-width:520px;
+    margin:0 auto;
+}
+.input-box select{
+    appearance:none;
+    -webkit-appearance:none;
+    -moz-appearance:none;
+}
+</style>
+</head>
+<body>
+
+<div class="auth-wrapper">
+
+<div class="left-panel" id="vanta-bg">
+
+<div class="left-overlay"></div>
+
+<div class="left-content">
+
+<h1>
+From User Setup to Task
+Completion Manage It All
+Smoothly
+</h1>
+
+<div class="bottom-text">
+Manage. Track. Deliver.
+</div>
+
+</div>
+
+<div class="status-card">
+<span class="dot"></span>
+System Online
+</div>
+
+</div>
+<div class="right-panel">
+
+    <div class="title">
+        Accounting Practitioner Firm
+    </div>
+
+    <div class="subtitle">
+        Enter your firm information.
+    </div>
+
+    <form id="clientForm">
+
+        <div class="form-group">
+            <label>Firm Name</label>
+
+            <div class="input-box">
+                <input
+                    type="text"
+                    id="firm_name"
+                    placeholder="Enter your firm name">
+
+                <i class="fa-solid fa-building"></i>
+            </div>
+        </div>
+
+        <div class="form-group">
+            <label>Type Of Practice</label>
+
+            <div class="input-box">
+                <select id="practice_type">
+
+                    <option value="">
+                        Select Type of Practice
+                    </option>
+
+                    <option>
+                        Individual/Proprietorship Firm
+                    </option>
+
+                    <option>
+                        Partnership Firm
+                    </option>
+
+                    <option>
+                        Pvt. Ltd. Company
+                    </option>
+
+                    <option>
+                        LLP Company
+                    </option>
+
+                    <option>
+                        Others
+                    </option>
+
+                </select>
+
+                 <i class="fa-solid fa-chevron-down select-icon"></i>
+            </div>
+        </div>
+
+        <div class="form-group">
+            <label>State</label>
+
+            <div class="input-box">
+                <select id="state_id">
+
+                    <option value="">
+                        -- Select State --
+                    </option>
+
+                    <option>Andhra Pradesh (37)</option>
+                    <option>Arunachal Pradesh (12)</option>
+                    <option>Assam (18)</option>
+                    <option>Bihar (10)</option>
+                    <option>Chhattisgarh (22)</option>
+                    <option>Goa (30)</option>
+                    <option>Gujarat (24)</option>
+                    <option>Haryana (06)</option>
+                    <option>Himachal Pradesh (02)</option>
+                    <option>Jharkhand (20)</option>
+                    <option>Karnataka (29)</option>
+                    <option>Kerala (32)</option>
+                    <option>Madhya Pradesh (23)</option>
+                    <option>Maharashtra (27)</option>
+                    <option>Tamil Nadu (33)</option>
+                    <option>Telangana (36)</option>
+                    <option>Uttar Pradesh (09)</option>
+                    <option>West Bengal (19)</option>
+
+                </select>
+
+                <i class="fa-solid fa-location-dot"></i>
+            </div>
+        </div>
+
+        <div class="checkbox">
+
+            <input
+                type="checkbox"
+                id="remember_me">
+
+            <label for="remember_me">
+                Agree to
+                <a href="#">
+                    Terms & Privacy
+                </a>
+            </label>
+
+        </div>
+
+        <button
+            class="btn"
+            type="submit">
+
+            Submit
+
+        </button>
+
+    </form>
+
+    <div class="footer">
+
+        <div>
+            2026 - 2027 ©
+            <a href="#">CADesk</a>
+        </div>
+
+        <div>
+            Powered By
+            <a href="#">Techkshetra</a>
+        </div>
+
+    </div>
+
+</div>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r134/three.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/vanta@latest/dist/vanta.rings.min.js"></script>
+
+<script>
+
+VANTA.RINGS({
+
+el:"#vanta-bg",
+
+mouseControls:true,
+touchControls:true,
+
+backgroundColor:0x020817,
+
+color:0x00e5ff,
+color2:0xff00aa,
+
+waveHeight:18,
+waveSpeed:1,
+
+scale:1,
+scaleMobile:1
+
+});
+
+</script>
+
+</body>
+</html>

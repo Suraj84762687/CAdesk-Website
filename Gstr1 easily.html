@@ -1,0 +1,2813 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <link rel="stylesheet"
+href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css">
+    <!-- Scroll To Top Button -->
+<button id="scrollTopBtn" title="Go to top">
+    <i class="fas fa-arrow-up"></i>
+    <link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</button>
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>CAdesk – Best CA Practice Management Software</title>
+<meta name="description" content="CAdesk is an all-in-one CA practice management software with GST reconciliation, task management, client management, audit tracking, and billing automation.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+<link rel="stylesheet" href="style.css">
+<script>
+document.addEventListener("DOMContentLoaded",function(){
+    document.getElementById("navbar").classList.add("scrolled");
+});
+</script>
+</script>
+</head>
+<!-- Floating Button -->
+<div class="chat-toggle" id="chatToggle">
+    <i class="fa-regular fa-message"></i>
+</div>
+
+<!-- Chat Window -->
+<div class="chat-popup" id="chatPopup">
+
+    <div class="chat-header">
+
+        <div class="chat-title">
+            <img src="fgf1.png" alt="">
+            <span>CAdesk Assistant</span>
+        </div>
+
+        <button class="chat-close" id="chatClose">
+            ✕
+        </button>
+
+    </div>
+
+    <div class="chat-body">
+
+        <div class="chat-message">
+            👋 Welcome to CAdesk.
+            How can we help you today?
+        </div>
+
+        <div class="chat-options">
+
+            <button>📅 Book a Demo</button>
+
+            <button>🎥 Watch Videos</button>
+
+            <button>🚀 Get Started</button>
+
+            <button>📞 Contact Sales</button>
+
+        </div>
+        <div class="chat-popup">
+
+    <div class="chat-header">
+        ...
+    </div>
+
+    <div class="chat-body">
+
+        <div class="chat-message">
+            ...
+        </div>
+
+        <div class="chat-options">
+            ...
+        </div>
+
+        <!-- ADD NEW CONTENT HERE -->
+
+    </div>
+
+</div>
+  <div class="chat-info">
+
+    CAdesk uses the information you provide to assist with
+    demo scheduling, GST reconciliation queries, client
+    follow-ups, document management, and onboarding support.
+
+    Read our
+    <a href="privacy.html">Privacy Policy</a>.
+</div>
+
+<div class="chat-input-box">
+
+    <input
+        type="text"
+        placeholder="Ask me anything..."
+    >
+
+    <button>
+        <i class="fa-solid fa-paperclip"></i>
+    </button>
+
+    <button>
+        <i class="fa-regular fa-paper-plane"></i>
+    </button>
+
+</div>
+
+<div class="chat-disclaimer">
+    AI-generated responses may be inaccurate.
+</div>
+    </div>
+
+</div>
+<script>
+const chatToggle =
+document.getElementById('chatToggle');
+
+const chatPopup =
+document.getElementById('chatPopup');
+
+const chatClose =
+document.getElementById('chatClose');
+
+chatToggle.addEventListener('click',()=>{
+
+    chatPopup.classList.add('active');
+
+    chatToggle.style.display='none';
+
+});
+
+chatClose.addEventListener('click',()=>{
+
+    chatPopup.classList.remove('active');
+
+    chatToggle.style.display='flex';
+
+});
+</script>
+<script>
+document.addEventListener("DOMContentLoaded", function(){
+
+    const fadeElements =
+    document.querySelectorAll(".fade-up");
+
+    const observer =
+    new IntersectionObserver((entries)=>{
+
+        entries.forEach((entry)=>{
+
+            if(entry.isIntersecting){
+                entry.target.classList.add("visible");
+            }
+
+        });
+
+    },{
+        threshold:0.15
+    });
+
+    fadeElements.forEach((element)=>{
+        observer.observe(element);
+    });
+
+});
+</script>
+<a href="#home" id="scrollTopBtn">
+    <i class="fas fa-arrow-up"></i>
+</a>
+<style>
+  #scrollTopBtn{
+
+    position:fixed;
+
+    bottom:30px;
+    right:30px;
+
+    width:55px;
+    height:55px;
+
+    background:#2d2d2d;
+
+    color:#fff;
+
+    border-radius:50%;
+
+    display:flex;
+
+    align-items:center;
+    justify-content:center;
+
+    font-size:20px;
+
+    text-decoration:none;
+
+    box-shadow:0 5px 20px rgba(0,0,0,.2);
+
+    z-index:9999;
+
+    opacity:0;
+    visibility:hidden;
+
+    transform:translateY(20px);
+
+    transition:.4s ease;
+}
+
+#scrollTopBtn.show{
+
+    opacity:1;
+    visibility:visible;
+
+    transform:translateY(0);
+}
+
+#scrollTopBtn:hover{
+
+    background:#2563eb;
+
+    transform:translateY(-5px);
+}
+#scrollTopBtn{
+
+    width:45px;
+    height:45px;
+
+    background:#3a3a3a;
+
+    border-radius:50%;
+
+    color:#fff;
+
+    font-size:16px;
+}
+</style>
+<script>
+const demoBtns =
+document.querySelectorAll('[data-modal="demo"]');
+
+const demoModal =
+document.getElementById('demoModal');
+
+const closeDemo =
+document.getElementById('closeDemo');
+
+demoBtns.forEach(btn => {
+
+    btn.addEventListener('click', function(e){
+
+        e.preventDefault();
+
+        demoModal.classList.add('active');
+
+    });
+
+});
+
+closeDemo.addEventListener('click', function(){
+
+    demoModal.classList.remove('active');
+
+});
+
+window.addEventListener('click', function(e){
+
+    if(e.target === demoModal){
+
+        demoModal.classList.remove('active');
+
+    }
+
+});
+</script>
+<body>
+
+<div id="progress-bar"></div>
+
+<!-- NAV -->
+<nav id="navbar">
+  <div class="nav-inner">
+    <a href="index.html" class="nav-logo">
+    <img src="ghg1.png" alt="CAdesk Logo" class="logo-img">
+    </a>
+    <ul class="nav-links">
+      <li><a href="index.html#features">Features</a></li>
+      <li class="nav-dropdown">
+        <a href="#">Solutions</a>
+        <div class="dropdown-panel">
+          <a href="gst.html"><i class="fas fa-file-invoice"></i> GST Reconciliation</a>
+          <a href="file.html"><i class="fas fa-folder-open"></i> File Organizer</a>
+          <a href="whatsapp.html"><i class="fab fa-whatsapp"></i> WhatsApp Connect</a>
+          <a href="audit.html"><i class="fas fa-search-dollar"></i> Audit Management</a>
+          <a href="task.html"><i class="fas fa-tasks"></i> Task Management</a>
+          <a href="billing.html"><i class="fas fa-receipt"></i> Automated Billing</a>
+          <a href="service.html"><i class="fas fa-headset"></i> Service Request</a>
+          <a href="digital.html"><i class="fas fa-globe"></i> Digital Presence</a>
+          <a href="mobile.html"><i class="fas fa-mobile-alt"></i> Mobile App</a>
+          
+        </div>
+      </li>
+      <li><a href="pricing.html">Pricing</a></li>
+      <li><a href="index.html#contact">Contact</a></li>
+      <li><a href="blog.html">Blog</a></li>
+      <li><a href="signup.html" class="nav-cta">Get Started Free</a></li>
+    </ul>
+    <button class="nav-mobile-btn" id="mobileMenuBtn"><i class="fas fa-bars"></i></button>
+  </div>
+</nav>
+<!-- MOBILE MENU -->
+<div class="mobile-menu" id="mobileMenu">
+  <a href="#features">Features</a>
+  <a href="gst.html">GST Reconciliation</a>
+  <a href="file.html">File Organizer</a>
+  <a href="whatsapp.html">WhatsApp Connect</a>
+  <a href="audit.html">Audit Management</a>
+  <a href="task.html">Task Management</a>
+  <a href="billing.html">Automated Billing</a>
+  <a href="details.html">Digital Presence</a>
+  <a href="mobile.html">Mobile App</a>
+  <a href="pricing.html">Pricing</a>
+  <a href="#contact">Contact</a>
+  <a href="signup.html" class="mobile-cta">Get Started Free →</a>
+</div>
+<style>
+.nav.scrolled .nav-links a {
+    color: #ffffff !important; 
+}
+nav{
+
+    background:#ffffff !important;
+
+    box-shadow:0 2px 20px rgba(0,0,0,0.08);
+
+    border-bottom:1px solid #e5e7eb;
+}
+
+.nav-links a{
+
+    color:#1c2340 !important;
+}
+
+.nav-logo-text{
+
+    color:#1c2340 !important;
+}
+.nav-links a:hover {
+    color: #1c2340!important;
+    background:white!important;
+}
+</style>
+<!-- ==========================================================
+                    BLOG DETAILS HERO
+========================================================== -->
+
+<section class="blog-details-hero">
+
+    <div class="blog-container">
+
+        <!-- Breadcrumb -->
+
+        <div class="blog-breadcrumb">
+
+            <a href="blog.html">Blog Home</a>
+
+            <span>›</span>
+
+            <a href="gst blog.html">GST Updates</a>
+
+            <span>›</span>
+
+            <button>
+
+                How to File GSTR-1 Easily?
+                A Complete Step-by-Step Guide
+
+            </button>
+
+        </div>
+
+        <!-- HERO GRID -->
+
+        <div class="blog-hero-grid">
+
+            <!-- LEFT META -->
+
+            <aside class="blog-meta">
+
+                <div class="meta-card">
+
+                    <small>Reading Time</small>
+
+                    <h4>
+
+                        2 mins read
+
+                        <br>
+
+                        By Soumya I
+
+                        <br>
+
+                        Sales Executive
+
+                    </h4>
+
+                </div>
+
+                <div class="meta-card">
+
+                    <small>Published</small>
+
+                    <h4>
+
+                        April 14, 2026
+
+                    </h4>
+
+                </div>
+
+                <div class="meta-card">
+
+                    <small>Category</small>
+
+                    <h4>
+
+                        GST Updates
+
+                    </h4>
+
+                </div>
+
+            </aside>
+
+            <!-- RIGHT -->
+
+            <div class="blog-heading">
+
+                <h1>
+
+                    How to File GSTR-1 Easily?
+                    A Complete Step-by-Step Guide
+
+                </h1>
+
+                <p>
+
+                    Learn the complete step-by-step process of filing
+                    GSTR-1 accurately. This guide helps businesses
+                    understand invoice reporting, avoid common filing
+                    mistakes, and ensure smooth GST compliance with
+                    confidence.
+
+                </p>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- ==========================================================
+                    ARTICLE SECTION
+========================================================== -->
+
+<section class="blog-article-section">
+
+<div class="article-layout">
+
+<!-- ==========================================================
+                    SIDEBAR
+========================================================== -->
+
+<aside class="article-sidebar">
+
+<div class="sidebar-inner">
+
+<h3>
+
+Latest GST Updates
+
+</h3>
+
+<a href="gst2.0.html" class="side-post">
+
+<h4>
+
+GST 2.0 Explained
+
+</h4>
+
+<span>
+
+May 14, 2026
+
+</span>
+
+</a>
+
+<a href="tobacco gst.html" class="side-post">
+
+<h4>
+
+    GST Advisory on RSP-Based Tobacco Goods under GST
+
+</h4>
+
+<span>
+
+January 30, 2026
+
+</span>
+
+</a>
+
+<a href="gst notice.html" class="side-post">
+
+<h4>
+
+GST Notice
+Management
+Framework
+
+</h4>
+
+<span>
+
+March 06, 2026
+
+</span>
+
+</a>
+
+<a href="gst aato.html" class="side-post">
+
+<h4>
+
+GST Advisory: AATO Timeline Revised for FY 2025-26
+
+</h4>
+
+<span>
+
+July 07, 2026
+
+</span>
+
+</a>
+
+<a href="Gstr1 easily.html"
+
+class="side-post active">
+
+<h4>
+
+How to File
+GSTR-1 Easily
+
+</h4>
+
+<span>
+
+April 14, 2026
+
+</span>
+
+</a>
+
+</div>
+
+</aside>
+
+<!-- ==========================================================
+                    ARTICLE CONTENT
+========================================================== -->
+
+<article class="article-content">
+
+<!-- FEATURED IMAGE -->
+
+<div class="article-image">
+
+<img src="pop6.png"
+
+alt="How to File GSTR-1 Easily">
+
+</div>
+
+<!-- INTRODUCTION -->
+
+<p>
+
+Filing GSTR-1 is an essential responsibility for every
+GST-registered business. It contains details of all outward
+supplies made during a tax period and enables customers to
+claim Input Tax Credit (ITC).
+
+</p>
+
+<p>
+
+Submitting accurate invoice information not only ensures GST
+compliance but also minimizes errors, notices, and delays in
+return processing.
+
+</p>
+
+<p>
+
+This guide explains the complete GSTR-1 filing process in a
+simple, structured manner to help taxpayers file their returns
+accurately and confidently.
+
+</p>
+
+<!-- ==========================================================
+                    OVERVIEW
+========================================================== -->
+
+<h2>
+
+What is GSTR-1?
+
+</h2>
+
+<p>
+
+GSTR-1 is a monthly or quarterly GST return that contains the
+details of all outward supplies (sales) made by a registered
+taxpayer.
+
+It includes invoice-wise information for B2B transactions,
+B2C sales, exports, debit notes, credit notes, and other
+taxable supplies reported during the return period.
+
+</p>
+
+<div class="content-card">
+
+<h4>
+
+GSTR-1 Includes
+
+</h4>
+
+<ul>
+
+<li>
+
+B2B Sales Invoices
+
+</li>
+
+<li>
+
+B2C Sales
+
+</li>
+
+<li>
+
+Export Transactions
+
+</li>
+
+<li>
+
+Credit Notes & Debit Notes
+
+</li>
+
+<li>
+
+Amendments to Earlier Returns
+
+</li>
+
+</ul>
+
+</div>
+
+<blockquote>
+
+Accurate GSTR-1 filing ensures smooth Input Tax Credit (ITC)
+flow for customers and helps businesses maintain proper GST
+compliance.
+
+</blockquote>
+<!-- ==========================================================
+                STEP-BY-STEP PROCESS
+========================================================== -->
+
+<h2>
+
+Step-by-Step Process to File GSTR-1
+
+</h2>
+
+<p>
+
+Filing GSTR-1 becomes much easier when each step is completed
+systematically. Follow the process below to ensure accurate
+return filing and smooth GST compliance. 
+
+</p>
+
+<!-- ==========================================================
+                STEP 1
+========================================================== -->
+
+<div class="highlight-box">
+
+<h3>
+
+Step 1 – Login to the GST Portal
+
+</h3>
+
+<p>
+
+Visit the official GST Portal and sign in using your GSTIN,
+username, and password. Make sure your credentials are valid
+before proceeding. :contentReference[oaicite:1]{index=1}
+
+</p>
+
+</div>
+
+<!-- ==========================================================
+                STEP 2
+========================================================== -->
+
+<h3>
+
+Step 2 – Go to the Returns Dashboard
+
+</h3>
+
+<p>
+
+After logging in, navigate to the Returns Dashboard to select
+the return period for filing GSTR-1. :contentReference[oaicite:2]{index=2}
+
+</p>
+
+<div class="content-card">
+
+<h4>
+
+Navigation
+
+</h4>
+
+<ul>
+
+<li>Click <strong>Services → Returns → Returns Dashboard</strong>.</li>
+
+<li>Select the appropriate <strong>Financial Year</strong>.</li>
+
+<li>Select the <strong>Return Filing Period</strong>.</li>
+
+</ul>
+
+</div>
+
+<!-- ==========================================================
+                STEP 3
+========================================================== -->
+
+<h3>
+
+Step 3 – Select GSTR-1
+
+</h3>
+
+<p>
+
+Choose <strong>GSTR-1 (Outward Supplies)</strong> from the list
+of available GST returns. You may either prepare the return
+online or upload it using the offline utility. :contentReference[oaicite:3]{index=3}
+
+</p>
+
+<!-- ==========================================================
+                STEP 4
+========================================================== -->
+
+<h3>
+
+Step 4 – Enter Invoice Details
+
+</h3>
+
+<p>
+
+Enter all outward supply details carefully. Incorrect invoice
+information can lead to reconciliation issues and ITC
+mismatches. :contentReference[oaicite:4]{index=4}
+
+</p>
+
+<div class="table-responsive">
+
+<table class="blog-table">
+
+<thead>
+
+<tr>
+
+<th>Invoice Type</th>
+
+<th>Information Required</th>
+
+</tr>
+
+</thead>
+
+<tbody>
+
+<tr>
+
+<td>B2B Invoices</td>
+
+<td>Sales made to registered taxpayers.</td>
+
+</tr>
+
+<tr>
+
+<td>B2C Sales</td>
+
+<td>Large and small customer transactions.</td>
+
+</tr>
+
+<tr>
+
+<td>Exports</td>
+
+<td>Exports with payment of tax or under LUT.</td>
+
+</tr>
+
+<tr>
+
+<td>Credit / Debit Notes</td>
+
+<td>Adjustments relating to previous invoices.</td>
+
+</tr>
+
+</tbody>
+
+</table>
+
+</div>
+
+<!-- ==========================================================
+                STEP 5
+========================================================== -->
+
+<h3>
+
+Step 5 – Review & Validate Data
+
+</h3>
+
+<p>
+
+Before submission, verify every invoice and tax value
+carefully. Even small errors may delay processing or create
+future GST notices. :contentReference[oaicite:5]{index=5}
+
+</p>
+
+<div class="content-card">
+
+<h4>
+
+Checklist Before Filing
+
+</h4>
+
+<ul>
+
+<li>Verify GSTIN numbers.</li>
+
+<li>Check invoice numbers and invoice dates.</li>
+
+<li>Verify taxable value and GST amount.</li>
+
+<li>Identify duplicate or missing invoices.</li>
+
+<li>Confirm that all outward supplies are reported.</li>
+
+</ul>
+
+</div>
+
+<!-- ==========================================================
+                STEP 6
+========================================================== -->
+
+<h3>
+
+Step 6 – Generate Summary
+
+</h3>
+
+<p>
+
+Generate the return summary and review all reported details
+before submission. This provides a final opportunity to
+identify mistakes. :contentReference[oaicite:6]{index=6}
+
+</p>
+
+<blockquote>
+
+Always review the generated summary before filing.
+A few minutes spent verifying data can prevent future GST
+notices and reconciliation issues.
+
+</blockquote>
+
+<!-- ==========================================================
+                STEP 7
+========================================================== -->
+
+<h3>
+
+Step 7 – Submit & File GSTR-1
+
+</h3>
+
+<p>
+
+Once everything has been verified, submit the return and file
+it using one of the approved authentication methods. 
+
+</p>
+
+<div class="highlight-box">
+
+<h3>
+
+Available Filing Methods
+
+</h3>
+
+<ul>
+
+<li>Digital Signature Certificate (DSC)</li>
+
+<li>Electronic Verification Code (EVC)</li>
+
+</ul>
+
+</div>
+
+<!-- ==========================================================
+                PRO TIPS
+========================================================== -->
+
+<h2>
+
+Pro Tips for Smooth GSTR-1 Filing
+
+</h2>
+
+<div class="content-card">
+
+<ul>
+
+<li>Maintain updated sales records.</li>
+
+<li>Reconcile sales data before filing.</li>
+
+<li>Avoid filing on the last day.</li>
+
+<li>Double-check every invoice.</li>
+
+<li>Keep all supporting documents ready.</li>
+
+</ul>
+
+</div>
+
+<!-- ==========================================================
+                FINAL THOUGHTS
+========================================================== -->
+
+<h2>
+
+Final Thoughts
+
+</h2>
+
+<p>
+
+Filing GSTR-1 doesn't have to be complicated. By following a
+structured process, maintaining accurate records, and verifying
+all invoice details before submission, businesses can complete
+their GST compliance efficiently while avoiding unnecessary
+errors and notices. :contentReference[oaicite:0]{index=0}
+
+</p>
+
+<p>
+
+Regular reconciliation, timely filing, and proper documentation
+are the foundation of hassle-free GST compliance. Staying
+organized not only saves time but also improves the accuracy of
+future GST returns.
+
+</p>
+
+<blockquote>
+
+Accurate GST filing today prevents compliance issues tomorrow.
+Review every invoice carefully before submitting your return.
+
+</blockquote>
+
+<!-- ==========================================================
+                KEY TAKEAWAYS
+========================================================== -->
+
+<h2>
+
+Key Takeaways
+
+</h2>
+
+<div class="content-card">
+
+<h4>
+
+Quick Summary
+
+</h4>
+
+<ul>
+
+<li>Understand the purpose of GSTR-1 before filing.</li>
+
+<li>Report all outward supplies accurately.</li>
+
+<li>Verify GSTINs and invoice details carefully.</li>
+
+<li>Generate and review the return summary.</li>
+
+<li>File using DSC or EVC after validation.</li>
+
+<li>Maintain proper documentation for future reference.</li>
+
+</ul>
+
+</div>
+
+<!-- ==========================================================
+                NEED HELP
+========================================================== -->
+
+<h2>
+
+Need Help with GST Compliance?
+
+</h2>
+
+<p>
+
+Managing GST returns, reconciliations, notices, and client
+communication manually can become time-consuming for growing
+businesses and CA firms.
+
+</p>
+
+<p>
+
+CAdesk helps professionals simplify GST compliance through
+automation, centralized document management, task tracking,
+client communication, and smart workflow management.
+
+</p>
+
+<div class="highlight-box">
+
+<h3>
+
+How CAdesk Helps
+
+</h3>
+
+<ul>
+
+<li>GST Return Management</li>
+
+<li>GST Reconciliation</li>
+
+<li>Task Management</li>
+
+<li>Client Document Organizer</li>
+
+<li>WhatsApp Client Communication</li>
+
+<li>Notice Management</li>
+
+<li>Automated Billing</li>
+
+<li>Practice Management Dashboard</li>
+
+</ul>
+
+</div>
+
+<!-- ==========================================================
+                CADESK EDITORIAL
+========================================================== -->
+
+<div class="editorial-box">
+
+<h4>
+
+CAdesk Editorial Team
+
+</h4>
+
+<p>
+
+The CAdesk Editorial Team regularly publishes GST updates,
+Income Tax updates, compliance guides, automation insights,
+and practice management articles to help Chartered
+Accountants and businesses stay informed with the latest
+regulatory changes.
+
+</p>
+
+</div>
+
+<!-- ==========================================================
+                RELATED BLOGS
+========================================================== -->
+
+<div class="related-section">
+
+<h3>
+
+Related Blogs
+
+</h3>
+
+<div class="related-grid">
+
+<!-- Blog 1 -->
+
+<a href="gst aato.html"
+
+class="related-card">
+
+<img src="aato.png"
+
+alt="GST 2.0 Explained">
+
+<span>
+
+GST Updates
+
+</span>
+
+<h4>
+
+GST UPDATES
+GST Advisory: AATO Timeline Revised for FY 2025-26
+
+</h4>
+
+</a>
+
+<!-- Blog 2 -->
+
+<a href="gst notice.html"
+
+class="related-card">
+
+<img src="pop4.png"
+
+alt="GST Notice Management Framework">
+
+<span>
+
+GST Updates
+
+</span>
+
+<h4>
+
+2026 GST Notice Management:
+A Pro CA Framework
+
+</h4>
+
+</a>
+
+<!-- Blog 3 -->
+
+<a href="gstr3b.html"
+
+class="related-card">
+
+<img src="inc8.png"
+
+alt="GSTN Update">
+
+<span>
+
+GST Updates
+
+</span>
+
+<h4>
+
+Important GSTN Update:
+Appeal Pre-Deposit &
+GSTR-3B Interest
+
+</h4>
+
+</a>
+
+</div>
+
+</div>
+
+<!-- ==========================================================
+                END ARTICLE
+========================================================== -->
+
+</article>
+
+</div>
+
+</section>
+<style>
+    /*==========================================================
+                    GOOGLE FONT
+==========================================================*/
+
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap');
+
+/*==========================================================
+                    RESET
+==========================================================*/
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+html{
+    scroll-behavior:smooth;
+}
+
+body{
+
+    font-family:'Poppins',sans-serif;
+
+    background:#ffffff;
+
+    color:#1f2937;
+
+    line-height:1.5;
+
+    overflow-x:hidden;
+
+}
+
+img{
+
+    max-width:100%;
+
+    display:block;
+
+}
+
+a{
+
+    text-decoration:none;
+
+}
+
+ul{
+
+    list-style:none;
+
+    padding:0;
+
+    margin:0;
+
+}
+
+section{
+
+    position:relative;
+
+}
+
+/*==========================================================
+                    CONTAINER
+==========================================================*/
+
+.blog-container{
+
+    width:min(1320px,92%);
+
+    margin:auto;
+
+}
+
+.article-layout{
+
+    width:min(1320px,92%);
+
+    margin:auto;
+
+}
+
+/*==========================================================
+                    HERO
+==========================================================*/
+
+.blog-details-hero{
+
+    background:#ffffff;
+
+    padding:120px 0 70px;
+
+}
+
+/*==========================================================
+                    BREADCRUMB
+==========================================================*/
+
+.blog-breadcrumb{
+
+    display:flex;
+
+    align-items:center;
+
+    flex-wrap:wrap;
+
+    gap:10px;
+
+    margin-bottom:55px;
+
+}
+
+.blog-breadcrumb a{
+
+    color:#6b7280;
+
+    font-size:15px;
+
+    font-weight:500;
+
+    transition:.3s;
+
+}
+
+.blog-breadcrumb a:hover{
+
+    color:#2563eb;
+
+}
+
+.blog-breadcrumb span{
+
+    color:#9ca3af;
+
+    font-size:14px;
+
+}
+
+.blog-breadcrumb button{
+
+    border:none;
+
+    background:none;
+
+    padding:0;
+
+    color:#111827;
+
+    font-size:15px;
+
+    font-family: 'Poppins';
+
+    font-weight:600;
+
+    cursor:default;
+
+}
+
+/*==========================================================
+                    HERO GRID
+==========================================================*/
+
+.blog-hero-grid{
+
+    display:grid;
+
+    grid-template-columns:250px 1fr;
+
+    gap:70px;
+
+    align-items:start;
+
+}
+
+/*==========================================================
+                    META SECTION
+==========================================================*/
+
+.blog-meta{
+
+    padding-top:5px;
+
+}
+
+.meta-card{
+
+    margin-bottom:35px;
+
+}
+
+.meta-card:last-child{
+
+    margin-bottom:0;
+
+}
+
+.meta-card small{
+
+    display:block;
+
+    margin-bottom:8px;
+
+    color:#6b7280;
+
+    text-transform:uppercase;
+
+    letter-spacing:.5px;
+
+    font-size:13px;
+
+    font-weight:500;
+
+}
+
+.meta-card h4{
+
+    color:#111827;
+
+    font-size:17px;
+
+    font-weight:600;
+
+    line-height:1.6;
+
+}
+
+/*==========================================================
+                    HERO CONTENT
+==========================================================*/
+
+.blog-heading{
+
+    max-width:860px;
+
+}
+
+.blog-heading h1{
+
+    margin-bottom:20px;
+
+    color:#111827;
+
+    font-size:35px;
+
+    font-weight:600;
+
+    line-height:1.15;
+
+}
+
+.blog-heading p{
+
+    max-width:760px;
+
+    color:#4b5563;
+
+    font-size:19px;
+
+    line-height:1.65;
+
+}
+
+/*==========================================================
+                    ARTICLE SECTION
+==========================================================*/
+
+.blog-article-section{
+
+    background:#ffffff;
+
+    padding:20px 0 100px;
+
+}
+
+/*==========================================================
+                    ARTICLE LAYOUT
+==========================================================*/
+
+.article-layout{
+
+    display:grid;
+
+    grid-template-columns:260px minmax(0,860px);
+
+    column-gap:50px;
+
+    align-items:start;
+
+}
+
+/*==========================================================
+                    SIDEBAR
+==========================================================*/
+
+.article-sidebar{
+
+    position:relative;
+
+    align-self:start;
+
+    height:100%;
+
+}
+
+.sidebar-inner{
+
+    position:sticky;
+
+    top:100px;
+
+}
+
+.sidebar-inner h3{
+
+    margin-bottom:15px;
+
+    color:#111827;
+
+    font-size:24px;
+
+    font-weight:600;
+
+    line-height:1.15;
+
+}
+
+/*==========================================================
+                    SIDEBAR POSTS
+==========================================================*/
+
+.side-post{
+
+    display:block;
+
+    padding:13px 0;
+
+    border-bottom:1px solid #e5e7eb;
+
+    transition:.3s ease;
+
+}
+
+.side-post:last-child{
+
+    border-bottom:none;
+
+}
+
+.side-post:hover{
+
+    padding-left:8px;
+
+}
+
+.side-post h4{
+
+    margin-bottom:2px;
+
+    color:#111827;
+
+    font-size:17px;
+
+    font-weight:600;
+
+    line-height:1.35;
+
+    transition:.3s;
+
+}
+
+.side-post:hover h4{
+
+    color:none;
+
+}
+
+.side-post span{
+
+    color:#6b7280;
+
+    font-size:14px;
+
+    font-weight:400;
+
+    line-height:1.5;
+
+}
+
+/*==========================================================
+                    ARTICLE CONTENT
+==========================================================*/
+
+.article-content{
+
+    width:100%;
+
+    max-width:860px;
+
+    justify-self:start;
+
+}
+
+/*==========================================================
+                    FEATURED IMAGE
+==========================================================*/
+
+.article-image{
+
+    border:none !important;
+
+    box-shadow:none !important;
+
+    background:transparent !important;
+
+    padding:0 !important;
+
+    margin:0 0 40px !important;
+
+}
+
+.article-image img{
+
+    display:block;
+
+    width:100%;
+
+    border:none !important;
+
+    border-radius:0 !important;
+
+    box-shadow:none !important;
+
+    background:transparent !important;
+
+}
+
+/*==========================================================
+                    IMAGE HOVER
+==========================================================*/
+
+.article-image:hover img{
+
+    transform:none;
+
+}
+
+/*==========================================================
+                    ARTICLE SPACING
+==========================================================*/
+
+.article-content>*:first-child{
+
+    margin-top:0;
+
+}
+
+.article-content>*:last-child{
+
+    margin-bottom:0;
+
+}
+
+/*==========================================================
+                    IMAGE CAPTION (OPTIONAL)
+==========================================================*/
+
+.image-caption{
+
+    margin-top:12px;
+
+    text-align:center;
+
+    color:#6b7280;
+
+    font-size:14px;
+
+    font-style:italic;
+
+}
+
+/*==========================================================
+                    ARTICLE TYPOGRAPHY
+==========================================================*/
+
+.article-content h2{
+
+    margin:30px 0 12px;
+
+    color:#111827;
+
+    font-size:26px;
+
+    font-weight:600;
+
+    line-height:1.2;
+
+}
+
+.article-content h3{
+
+    margin:24px 0 12px;
+
+    color:#111827;
+
+    font-size:26px;
+
+    font-weight:600;
+
+    line-height:1.35;
+
+}
+
+.article-content h4{
+
+    margin-bottom:16px;
+
+    color:#111827;
+
+    font-size:22px;
+
+    font-weight:600;
+
+    line-height:1.4;
+
+}
+
+.article-content p{
+
+    margin-bottom:15px;
+
+    color:#4b5563;
+
+    font-size:18px;
+
+    font-weight:400;
+
+    line-height:1.6;
+
+}
+
+.article-content strong{
+
+    color:#111827;
+
+    font-weight:600;
+
+}
+
+.article-content em{
+
+    font-style:italic;
+
+}
+
+/*==========================================================
+                    LINKS
+==========================================================*/
+
+.article-content a{
+
+    color:#2563eb;
+
+    font-weight:500;
+
+    text-decoration:none;
+
+    transition:.3s;
+
+}
+
+.article-content a:hover{
+
+    color:#1d4ed8;
+
+    text-decoration:underline;
+
+}
+
+/*==========================================================
+                    LISTS
+==========================================================*/
+
+.article-content ul{
+
+    margin:18px 0 0 22px;
+
+    padding-left:0;
+
+    list-style:disc;
+
+}
+
+.article-content ol{
+
+    margin:18px 0 0 22px;
+
+}
+
+.article-content li{
+
+    margin-bottom:12px;
+
+    color:#4b5563;
+
+    font-size:17px;
+
+    font-weight:400;
+
+    line-height:1.5;
+
+}
+
+.article-content li:last-child{
+
+    margin-bottom:0;
+
+}
+
+/*==========================================================
+                    CONTENT CARD
+==========================================================*/
+
+.content-card{
+
+    margin:25px 0;
+
+    padding:25px;
+
+    background:#f8fafc;
+
+    border:1px solid #e5e7eb;
+
+    border-radius:20px;
+
+    box-shadow:0 8px 25px rgba(15,23,42,.04);
+
+}
+
+.content-card h4{
+
+    margin-bottom:18px;
+
+}
+
+.content-card ul{
+
+    margin-top:12px;
+
+}
+
+/*==========================================================
+                    HIGHLIGHT BOX
+==========================================================*/
+
+.highlight-box{
+
+    margin:25px 0;
+
+    padding:24px;
+
+    background:#eef6ff;
+
+    border-left:6px solid #2563eb;
+
+    border-radius:20px;
+
+}
+
+.highlight-box h3{
+
+    margin-top:0;
+
+    margin-bottom:10px;
+
+}
+
+.highlight-box p:last-child{
+
+    margin-bottom:0;
+
+}
+
+.highlight-box ul{
+
+    margin-top:12px;
+
+}
+
+/*==========================================================
+                    BLOCKQUOTE
+==========================================================*/
+
+blockquote{
+
+    margin:30px 0;
+
+    padding:25px;
+
+    background:#f8fafc;
+
+    border-left:5px solid #2563eb;
+
+    border-radius:20px;
+
+    color:#111827;
+
+    font-size:20px;
+
+    font-weight:500;
+
+    font-style:normal;
+
+    line-height:1.5;
+
+}
+
+/*==========================================================
+                    HORIZONTAL RULE
+==========================================================*/
+
+.article-content hr{
+
+    border:none;
+
+    height:1px;
+
+    background:#e5e7eb;
+
+    margin:50px 0;
+
+}
+
+/*==========================================================
+                    TABLE RESPONSIVE
+==========================================================*/
+
+.table-responsive{
+
+    width:100%;
+
+    overflow-x:auto;
+
+    margin:35px 0;
+
+    border-radius:20px;
+
+}
+
+.blog-table{
+
+    width:100%;
+
+    border-collapse:collapse;
+
+    background:#ffffff;
+
+    border-radius:18px;
+
+    overflow:hidden;
+
+    box-shadow:0 10px 30px rgba(0,0,0,.05);
+
+}
+
+.blog-table thead{
+
+    background:#2563eb;
+
+}
+
+.blog-table th{
+
+    padding:16px 20px;
+
+    color:#ffffff;
+
+    text-align:left;
+
+    font-size:16px;
+
+    font-weight:600;
+
+    line-height:1.5;
+
+}
+
+.blog-table td{
+
+    padding:18px 20px;
+
+    border-bottom:1px solid #e5e7eb;
+
+    color:#4b5563;
+
+    font-size:16px;
+
+    line-height:1.5;
+
+}
+
+.blog-table tbody tr:nth-child(even){
+
+    background:#f8fafc;
+
+}
+
+.blog-table tbody tr:hover{
+
+    background:#eef6ff;
+
+}
+
+/*==========================================================
+                    CTA BUTTON
+==========================================================*/
+
+.official-btn{
+
+    display:inline-flex;
+
+    align-items:center;
+
+    justify-content:center;
+
+    gap:12px;
+
+    margin-top:18px;
+
+    padding:15px 28px;
+
+    background:#2563eb;
+
+    color:#ffffff !important;
+
+    border:none;
+
+    border-radius:14px;
+
+    font-size:16px;
+
+    font-weight:600;
+
+    line-height:1;
+
+    transition:.35s ease;
+
+    text-decoration:none !important;
+
+}
+
+.official-btn:hover{
+
+    background:#1d4ed8;
+
+    color:#ffffff !important;
+
+    transform:translateY(-2px);
+
+    box-shadow:0 15px 35px rgba(37,99,235,.25);
+
+    text-decoration:none !important;
+
+}
+
+.official-btn i{
+
+    font-size:15px;
+
+}
+
+/*==========================================================
+                    NEED HELP SECTION
+==========================================================*/
+
+.highlight-box .official-btn{
+
+    margin-top:18px;
+
+}
+
+/*==========================================================
+                    EDITORIAL BOX
+==========================================================*/
+
+.editorial-box{
+
+    margin-top:40px;
+
+    padding:25px;
+
+    background:#f8fafc;
+
+    border:1px solid #e5e7eb;
+
+    border-radius:22px;
+
+}
+
+.editorial-box h4{
+
+    margin-bottom:12px;
+
+    color:#111827;
+
+    font-size:24px;
+
+    font-weight:600;
+
+}
+
+.editorial-box p{
+
+    margin-bottom:0;
+
+    color:#4b5563;
+
+    font-size:17px;
+
+    line-height:1.8;
+
+}
+
+/*==========================================================
+                    ARTICLE IMAGE FIX
+==========================================================*/
+
+.article-image{
+
+    overflow:hidden;
+
+    border-radius:22px;
+
+}
+
+.article-image img{
+
+    width:100%;
+
+    display:block;
+
+    transition:none !important;
+
+    transform:none !important;
+
+}
+
+/*==========================================================
+                    TEXT SELECTION
+==========================================================*/
+
+::selection{
+
+    background:#2563eb;
+
+    color:#ffffff;
+
+}
+
+/*==========================================================
+                    RELATED BLOG SECTION
+==========================================================*/
+
+.related-section{
+
+    margin-top:0px;
+
+    padding-top:20px;
+
+}
+
+.related-section h3{
+
+    margin-bottom:20px;
+
+    color:#111827;
+
+    font-size:34px;
+
+    font-weight:600;
+
+    line-height:1.15;
+
+}
+
+/*==========================================================
+                    RELATED GRID
+==========================================================*/
+
+.related-grid{
+
+    display:grid;
+
+    grid-template-columns:repeat(3,1fr);
+
+    gap:15px;
+
+    align-items:stretch;
+
+}
+
+/*==========================================================
+                    BLOG CARD
+==========================================================*/
+
+.related-card{
+
+    display:flex;
+
+    flex-direction:column;
+
+    background:#ffffff;
+
+    border:1px solid #e5e7eb;
+
+    border-radius:20px;
+
+    overflow:hidden;
+
+    transition:.35s ease;
+
+    text-decoration:none !important;
+
+    height:100%;
+
+    box-shadow:0 5px 20px rgba(15,23,42,.04);
+
+}
+
+.related-card:hover{
+
+    transform:translateY(-6px);
+
+    box-shadow:0 18px 40px rgba(15,23,42,.08);
+
+}
+
+/*==========================================================
+                    CARD IMAGE
+==========================================================*/
+
+.related-card img{
+
+    width:100%;
+
+    height:220px;
+
+    object-fit:contain;
+
+    display:block;
+
+    transition:.35s ease;
+
+}
+
+.related-card:hover img{
+
+    transform:scale(1.04);
+
+}
+
+/*==========================================================
+                    CARD CONTENT
+==========================================================*/
+
+.related-card h4{
+
+    padding:22px 20px 10px;
+
+    color:#111827;
+
+    font-size:20px;
+
+    font-weight:600;
+
+    line-height:1.25;
+
+    transition:.3s;
+
+}
+
+.related-card span{
+
+    margin-top:auto;
+
+    padding:0 15px 0px;
+
+    color:#6b7280;
+
+    font-size:14px;
+
+    font-weight:500;
+
+}
+
+.related-card:hover h4{
+
+    color:none;
+
+}
+
+/*==========================================================
+                    REMOVE UNDERLINES
+==========================================================*/
+
+.related-card,
+.related-card:hover,
+.related-card:focus,
+.related-card:visited{
+
+    text-decoration:none !important;
+
+}
+
+.related-card *{
+
+    text-decoration:none !important;
+
+    color:inherit;
+
+}
+
+/*==========================================================
+                    CARD IMAGE FIX
+==========================================================*/
+
+.related-card picture,
+.related-card figure{
+
+    display:block;
+
+    margin:0;
+
+}
+
+.related-card img{
+
+    border-radius:0;
+
+}
+
+/*==========================================================
+                    CARD FOOTER
+==========================================================*/
+
+.related-card span{
+
+    display:block;
+
+}
+
+/*==========================================================
+                    SMOOTH ANIMATION
+==========================================================*/
+
+.related-card{
+
+    will-change:transform;
+
+}
+
+/*==========================================================
+                    RESPONSIVE - DESKTOP
+==========================================================*/
+
+@media (max-width:1200px){
+
+.blog-container,
+.article-layout{
+
+    width:94%;
+
+}
+
+.blog-hero-grid{
+
+    grid-template-columns:230px 1fr;
+
+    gap:50px;
+
+}
+
+.article-layout{
+
+    grid-template-columns:230px 1fr;
+
+    gap:45px;
+
+}
+
+.blog-heading h1{
+
+    font-size:38px;
+
+}
+
+.blog-heading p{
+
+    font-size:18px;
+
+}
+
+.article-content{
+
+    max-width:100%;
+
+}
+
+.related-grid{
+
+    grid-template-columns:repeat(3,1fr);
+
+    gap:20px;
+
+}
+
+}
+
+/*==========================================================
+                    TABLET
+==========================================================*/
+
+@media (max-width:991px){
+
+.blog-details-hero{
+
+    padding:90px 0 60px;
+
+}
+
+.blog-breadcrumb{
+
+    margin-bottom:40px;
+
+}
+
+.blog-hero-grid{
+
+    grid-template-columns:1fr;
+
+    gap:35px;
+
+}
+
+.blog-meta{
+
+    display:grid;
+
+    grid-template-columns:repeat(3,1fr);
+
+    gap:20px;
+
+}
+
+.meta-card{
+
+    margin:0;
+
+}
+
+.article-layout{
+
+    grid-template-columns:1fr;
+
+}
+
+.article-sidebar{
+
+    order:2;
+
+    margin-top:50px;
+
+}
+
+.sidebar-inner{
+
+    position:relative;
+
+    top:0;
+
+}
+
+.article-content{
+
+    order:1;
+
+    max-width:100%;
+
+}
+
+.related-grid{
+
+    grid-template-columns:repeat(2,1fr);
+
+}
+
+}
+
+/*==========================================================
+                    MOBILE
+==========================================================*/
+
+@media (max-width:768px){
+
+.blog-details-hero{
+
+    padding:80px 0 50px;
+
+}
+
+.blog-container,
+.article-layout{
+
+    width:92%;
+
+}
+
+.blog-breadcrumb{
+
+    gap:8px;
+
+}
+
+.blog-breadcrumb a,
+.blog-breadcrumb button{
+
+    font-size:13px;
+
+}
+
+.blog-meta{
+
+    grid-template-columns:1fr;
+
+    gap:15px;
+
+}
+
+.blog-heading h1{
+
+    font-size:30px;
+
+    line-height:1.35;
+
+}
+
+.blog-heading p{
+
+    font-size:16px;
+
+    line-height:1.5;
+
+}
+
+.article-content h2{
+
+    font-size:26px;
+
+}
+
+.article-content h3{
+
+    font-size:22px;
+
+}
+
+.article-content h4{
+
+    font-size:20px;
+
+}
+
+.article-content p{
+
+    font-size:16px;
+
+}
+
+.article-content li{
+
+    font-size:16px;
+
+}
+
+.content-card,
+.highlight-box,
+blockquote,
+.editorial-box{
+
+    padding:24px;
+
+}
+
+.blog-table th,
+.blog-table td{
+
+    padding:14px;
+
+    font-size:15px;
+
+}
+
+.related-grid{
+
+    grid-template-columns:1fr;
+
+}
+
+.related-card img{
+
+    height:210px;
+
+}
+
+.official-btn{
+
+    width:100%;
+
+    justify-content:center;
+
+}
+
+}
+
+/*==========================================================
+                    SMALL MOBILE
+==========================================================*/
+
+@media (max-width:480px){
+
+.blog-heading h1{
+
+    font-size:25px;
+
+}
+
+.blog-heading p{
+
+    font-size:15px;
+
+}
+
+.article-content h2{
+
+    font-size:22px;
+
+}
+
+.article-content h3{
+
+    font-size:20px;
+
+}
+
+.article-content p{
+
+    font-size:15px;
+
+}
+
+.article-content li{
+
+    font-size:15px;
+
+}
+
+.sidebar-inner h3{
+
+    font-size:22px;
+
+}
+
+.side-post h4{
+
+    font-size:15px;
+
+}
+
+.related-card h4{
+
+    font-size:18px;
+
+}
+
+.related-card span{
+
+    font-size:13px;
+
+}
+
+}
+
+/*==========================================================
+                    GLOBAL IMAGE FIX
+==========================================================*/
+
+img{
+
+    max-width:100%;
+
+    height:auto;
+
+    display:block;
+
+}
+
+/*==========================================================
+                    SCROLLBAR
+==========================================================*/
+
+::-webkit-scrollbar{
+
+    width:8px;
+
+}
+
+::-webkit-scrollbar-track{
+
+    background:#f3f4f6;
+
+}
+
+::-webkit-scrollbar-thumb{
+
+    background:#2563eb;
+
+    border-radius:10px;
+
+}
+
+::-webkit-scrollbar-thumb:hover{
+
+    background:#1d4ed8;
+
+}
+
+/*==========================================================
+                    SMOOTH SCROLL
+==========================================================*/
+
+html{
+
+    scroll-behavior:smooth;
+
+}
+
+/*==========================================================
+                    SELECTION
+==========================================================*/
+
+::selection{
+
+    background:#2563eb;
+
+    color:#ffffff;
+
+}
+</style>

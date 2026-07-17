@@ -1,0 +1,927 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    
+    <!-- Scroll To Top Button -->
+<button id="scrollTopBtn" title="Go to top">
+    <i class="fas fa-arrow-up"></i>
+    <link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</button>
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>CAdesk – Best CA Practice Management Software</title>
+<meta name="description" content="CAdesk is an all-in-one CA practice management software with GST reconciliation, task management, client management, audit tracking, and billing automation.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+<link rel="stylesheet" href="style.css">
+<script>
+    
+window.addEventListener("DOMContentLoaded", function () {
+
+    const navbar = document.getElementById("navbar");
+
+    if (navbar) {
+        navbar.classList.add("scrolled");
+    }
+
+    const progressBar = document.getElementById("progress-bar");
+
+    window.addEventListener("scroll", function () {
+
+        if (progressBar) {
+            const scrolled =
+                (window.scrollY /
+                (document.documentElement.scrollHeight - window.innerHeight)) * 100;
+
+            progressBar.style.width = scrolled + "%";
+        }
+
+    });
+
+});
+</script>
+</script>
+</head>
+<!-- Floating Button -->
+<div class="chat-toggle" id="chatToggle">
+    <i class="fa-regular fa-message"></i>
+</div>
+
+<!-- Chat Window -->
+<div class="chat-popup" id="chatPopup">
+
+    <div class="chat-header">
+
+        <div class="chat-title">
+            <img src="fgf1.png" alt="">
+            <span>CAdesk Assistant</span>
+        </div>
+        <button class="chat-floating-close" id="chatClose">
+        ✕
+    </button>
+
+    </div>
+        <div class="chat-body">
+
+        <div class="chat-message">
+            👋 Welcome to CAdesk.
+            How can we help you today?
+        </div>
+        
+    <div class="chat-options">
+
+    <a href="demo.html" class="chat-link-btn">
+        📅 Book a Demo
+    </a>
+
+    <a href="https://www.youtube.com/playlist?list=PL9jWx2mKzZwmXc3O11tc3kMQ0s-CgnImi" class="chat-link-btn">
+        🎥 Watch Videos
+    </a>
+
+    <a href="signup.html" class="chat-link-btn">
+        🚀 Get Started
+    </a>
+
+    <a href="contact.html" class="chat-link-btn">
+        📞 Contact Sales
+    </a>
+
+</div>
+        <div class="chat-popup">
+
+    <div class="chat-header">
+        ...
+    </div>
+
+    <div class="chat-body">
+
+        <div class="chat-message">
+            ...
+        </div>
+
+        <div class="chat-options">
+            ...
+        </div>
+
+        <!-- ADD NEW CONTENT HERE -->
+
+    </div>
+
+</div>
+  <div class="chat-info">
+
+    CAdesk uses the information you provide to assist with
+    demo scheduling, GST reconciliation queries, client
+    follow-ups, document management, and onboarding support.
+
+    Read our
+    <a href="#">Privacy Policy</a>.
+</div>
+
+<div class="chat-input-box">
+
+    <input
+        type="text"
+        placeholder="Ask me anything..."
+    >
+
+    <button>
+        <i class="fa-solid fa-paperclip"></i>
+    </button>
+
+    <button>
+        <i class="fa-regular fa-paper-plane"></i>
+    </button>
+
+</div>
+
+<div class="chat-disclaimer">
+    AI-generated responses may be inaccurate.
+</div>
+    </div>
+
+</div>
+<script>
+const chatToggle =
+document.getElementById('chatToggle');
+
+const chatPopup =
+document.getElementById('chatPopup');
+
+const chatClose =
+document.getElementById('chatClose');
+
+chatToggle.addEventListener('click',()=>{
+
+    chatPopup.classList.add('active');
+
+    chatToggle.style.display='none';
+
+});
+
+chatClose.addEventListener('click',()=>{
+
+    chatPopup.classList.remove('active');
+
+    chatToggle.style.display='flex';
+
+});
+</script>
+<script>
+document.addEventListener("DOMContentLoaded", function(){
+
+    const fadeElements =
+    document.querySelectorAll(".fade-up");
+
+    const observer =
+    new IntersectionObserver((entries)=>{
+
+        entries.forEach((entry)=>{
+
+            if(entry.isIntersecting){
+                entry.target.classList.add("visible");
+            }
+
+        });
+
+    },{
+        threshold:0.15
+    });
+
+    fadeElements.forEach((element)=>{
+        observer.observe(element);
+    });
+
+});
+</script>
+<a href="#home" id="scrollTopBtn">
+    <i class="fas fa-arrow-up"></i>
+</a>
+<style>
+  #scrollTopBtn{
+
+    position:fixed;
+
+    bottom:30px;
+    right:30px;
+
+    width:55px;
+    height:55px;
+
+    background:#2d2d2d;
+
+    color:#fff;
+
+    border-radius:50%;
+
+    display:flex;
+
+    align-items:center;
+    justify-content:center;
+
+    font-size:20px;
+
+    text-decoration:none;
+
+    box-shadow:0 5px 20px rgba(0,0,0,.2);
+
+    z-index:9999;
+
+    opacity:0;
+    visibility:hidden;
+
+    transform:translateY(20px);
+
+    transition:.4s ease;
+}
+
+#scrollTopBtn.show{
+
+    opacity:1;
+    visibility:visible;
+
+    transform:translateY(0);
+}
+
+#scrollTopBtn:hover{
+
+    background:#2563eb;
+
+    transform:translateY(-5px);
+}
+#scrollTopBtn{
+
+    width:45px;
+    height:45px;
+
+    background:#3a3a3a;
+
+    border-radius:50%;
+
+    color:#fff;
+
+    font-size:16px;
+}
+</style>
+<script>
+const demoBtns =
+document.querySelectorAll('[data-modal="demo"]');
+
+const demoModal =
+document.getElementById('demoModal');
+
+const closeDemo =
+document.getElementById('closeDemo');
+
+demoBtns.forEach(btn => {
+
+    btn.addEventListener('click', function(e){
+
+        e.preventDefault();
+
+        demoModal.classList.add('active');
+
+    });
+
+});
+
+closeDemo.addEventListener('click', function(){
+
+    demoModal.classList.remove('active');
+
+});
+
+window.addEventListener('click', function(e){
+
+    if(e.target === demoModal){
+
+        demoModal.classList.remove('active');
+
+    }
+
+});
+</script>
+<body>
+
+<div id="progress-bar"></div>
+
+<!-- NAV -->
+<nav id="navbar">
+  <div class="nav-inner">
+    <a href="index.html" class="nav-logo">
+    <img src="ghg1.png" alt="CAdesk Logo" class="logo-img">
+    </a>
+    <ul class="nav-links">
+      <li><a href="index.html#features">Features</a></li>
+      <li class="nav-dropdown">
+        <a href="#">Solutions</a>
+        <div class="dropdown-panel">
+          <a href="gst.html"><i class="fas fa-file-invoice"></i> GST Reconciliation</a>
+          <a href="file.html"><i class="fas fa-folder-open"></i> File Organizer</a>
+          <a href="whatsapp.html"><i class="fab fa-whatsapp"></i> WhatsApp Connect</a>
+          <a href="audit.html"><i class="fas fa-search-dollar"></i> Audit Management</a>
+          <a href="task.html"><i class="fas fa-tasks"></i> Task Management</a>
+          <a href="billing.html"><i class="fas fa-receipt"></i> Automated Billing</a>
+          <a href="service.html"><i class="fas fa-headset"></i> Service Request</a>
+          <a href="digital.html"><i class="fas fa-globe"></i> Digital Presence</a>
+          <a href="mobile.html"><i class="fas fa-mobile-alt"></i> Mobile App</a>
+          
+        </div>
+      </li>
+      <li><a href="pricing.html">Pricing</a></li>
+      <li><a href="index.html#contact">Contact</a></li>
+      <li><a href="blog.html">Blog</a></li>
+      <li><a href="signup.html" class="nav-cta">Get Started Free</a></li>
+    </ul>
+    <button class="nav-mobile-btn" id="mobileMenuBtn"><i class="fas fa-bars"></i></button>
+  </div>
+</nav>
+<!-- MOBILE MENU -->
+<div class="mobile-menu" id="mobileMenu">
+  <a href="#features">Features</a>
+  <a href="gst.html">GST Reconciliation</a>
+  <a href="file.html">File Organizer</a>
+  <a href="whatsapp.html">WhatsApp Connect</a>
+  <a href="audit.html">Audit Management</a>
+  <a href="task.html">Task Management</a>
+  <a href="pricing.html">Pricing</a>
+  <a href="#contact">Contact</a>
+  <a href="signup.html" class="mobile-cta">Get Started Free →</a>
+</div>
+<style>
+.nav.scrolled .nav-links a {
+    color: #ffffff !important; 
+}
+nav{
+
+    background:#ffffff !important;
+
+    box-shadow:0 2px 20px rgba(0,0,0,0.08);
+
+    border-bottom:1px solid #e5e7eb;
+}
+
+.nav-links a{
+
+    color:#1c2340 !important;
+}
+
+.nav-logo-text{
+
+    color:#1c2340 !important;
+}
+.nav-links a:hover {
+    color: #1c2340!important;
+    background:white!important;
+}
+</style>
+<section class="pricing-section">
+
+    <h2 class="pricing-title">
+        CADESK Pricing Plans
+    </h2>
+
+    <div class="pricing-toggle">
+        <button id="monthlyBtn" class="active">
+            Monthly
+        </button>
+
+        <button id="yearlyBtn">
+            Annually
+        </button>
+    </div>
+
+    <div class="pricing-grid">
+
+        <!-- SILVER -->
+
+        <div class="price-card">
+
+            <div class="plan-header silver">
+                Silver Plan
+            </div>
+
+            <div class="price">
+    ₹<span class="price-value"
+    data-month="2083"
+    data-year="24999">2,083</span>
+    <span class="duration">/ Month</span>
+</div>
+            <a href="signup.html" class="plan-btn">
+                Choose Silver Plan
+            </a>
+
+            <ul>
+                <li><i class="fas fa-users"></i> Up to 30 users</li>
+                <li><i class="fas fa-building"></i> Up to 300 clients</li>
+                <li><i class="fas fa-headset"></i> Dedicated Support</li>
+
+                <li><i class="fas fa-check"></i> Website / landing page</li>
+                <li><i class="fas fa-check"></i> CRM</li>
+                <li><i class="fas fa-check"></i> Clients management</li>
+                <li><i class="fas fa-check"></i> Service Request</li>
+                <li><i class="fas fa-check"></i> Task Management</li>
+                <li><i class="fas fa-check"></i> GST Reconciliation</li>
+                <li><i class="fas fa-check"></i> File Organizer</li>
+                <li><i class="fas fa-check"></i> Audit Management</li>
+                <li><i class="fas fa-check"></i> User Management</li>
+                <li><i class="fas fa-check"></i> Bulletin Board</li>
+                <li><i class="fas fa-check"></i> Instant Billing & Payments</li>
+                <li><i class="fas fa-check"></i> Reminders & Notifications</li>
+            </ul>
+
+        </div>
+
+        <!-- GOLD -->
+
+        <div class="price-card featured">
+
+            <div class="recommended">
+                RECOMMENDED
+            </div>
+
+            <div class="plan-header gold">
+                Gold Plan
+            </div>
+
+           <div class="price">
+    ₹<span class="price-value"
+    data-month="3333"
+    data-year="39999">3,333</span>
+    <span class="duration">/ Month</span>
+</div>
+            <a href="signup.html" class="plan-btn">
+                Choose Gold Plan
+            </a>
+
+            <ul>
+                <li><i class="fas fa-users"></i> Up to 60 users</li>
+                <li><i class="fas fa-building"></i> Up to 1000 clients</li>
+                <li><i class="fas fa-headset"></i> Dedicated Support</li>
+
+                <li><i class="fas fa-check"></i> Website / landing page</li>
+                <li><i class="fas fa-check"></i> CRM</li>
+                <li><i class="fas fa-check"></i> Clients management</li>
+                <li><i class="fas fa-check"></i> Service Request</li>
+                <li><i class="fas fa-check"></i> Task Management</li>
+                <li><i class="fas fa-check"></i> GST Reconciliation</li>
+                <li><i class="fas fa-check"></i> File Organizer</li>
+                <li><i class="fas fa-check"></i> Audit Management</li>
+                <li><i class="fas fa-check"></i> User Management</li>
+                <li><i class="fas fa-check"></i> Bulletin Board</li>
+                <li><i class="fas fa-check"></i> Instant Billing & Payments</li>
+                <li><i class="fas fa-check"></i> Reminders & Notifications</li>
+                <li><i class="fas fa-check"></i> Mobile application</li>
+            </ul>
+
+        </div>
+
+        <!-- PLATINUM -->
+
+        <div class="price-card">
+
+            <div class="plan-header platinum">
+                Platinum Plan
+            </div>
+
+            <div class="price">
+    ₹<span class="price-value"
+    data-month="4167"
+    data-year="50000">4,167</span>
+    <span class="duration">/ Month</span>
+</div>
+
+            <a href="signup.html" class="plan-btn">
+                Choose Platinum Plan
+            </a>
+
+            <ul>
+                <li><i class="fas fa-users"></i> Up to 100 users</li>
+                <li><i class="fas fa-building"></i> Up to 2500 clients</li>
+                <li><i class="fas fa-headset"></i> Dedicated Support</li>
+
+                <li><i class="fas fa-check"></i> Website / landing page</li>
+                <li><i class="fas fa-check"></i> CRM</li>
+                <li><i class="fas fa-check"></i> Clients management</li>
+                <li><i class="fas fa-check"></i> Service Request</li>
+                <li><i class="fas fa-check"></i> Task Management</li>
+                <li><i class="fas fa-check"></i> GST Reconciliation</li>
+                <li><i class="fas fa-check"></i> File Organizer</li>
+                <li><i class="fas fa-check"></i> WhatsApp Connect</li>
+                <li><i class="fas fa-check"></i> Audit Management</li>
+                <li><i class="fas fa-check"></i> User Management</li>
+                <li><i class="fas fa-check"></i> Bulletin Board</li>
+                <li><i class="fas fa-check"></i> Instant Billing & Payments</li>
+                <li><i class="fas fa-check"></i> Reminders & Notifications</li>
+                <li><i class="fas fa-check"></i> Mobile application</li>
+            </ul>
+
+        </div>
+
+    </div>
+
+</section>
+<style>
+    .pricing-section{
+    padding:110px 40px;
+    background:#fff;
+}
+
+.pricing-title{
+    text-align:center;
+    font-size:35px;
+    font-weight:600;
+    margin-bottom:25px;
+}
+
+.pricing-toggle{
+    display:flex;
+    justify-content:center;
+    gap:10px;
+    margin-bottom:40px;
+}
+
+.pricing-toggle button{
+    border:none;
+    padding:12px 30px;
+    border-radius:50px;
+    cursor:pointer;
+    font-weight:601;
+    font-family: 'Poppins';
+    background:#e5e7eb;
+}
+
+.pricing-toggle button.active{
+    background:#2563eb;
+    color:#fff;
+}
+
+.pricing-grid{
+    display:grid;
+    grid-template-columns:repeat(3,1fr);
+    gap:20px;
+    max-width:1300px;
+    margin:auto;
+}
+
+.price-card{
+    background:#fff;
+    border:1px solid #dbeafe;
+    border-radius:16px;
+    overflow:hidden;
+    position:relative;
+
+    transition:all .45s cubic-bezier(.22,1,.36,1);
+}
+
+.featured{
+    border:2px solid #2563eb;
+}
+
+.plan-header{
+    text-align:center;
+    color:#fff;
+    font-weight:601;
+    padding:18px;
+}
+
+.silver{
+    background:linear-gradient(90deg,#cbd5e1,#60a5fa);
+}
+
+.gold{
+    background:linear-gradient(90deg,#1e40af,#0ea5e9);
+}
+
+.platinum{
+    background:linear-gradient(90deg,#bae6fd,#06b6d4);
+}
+
+.price{
+    text-align:center;
+    color:#dc2626;
+    margin:25px;
+    font-size:40px;
+    font-weight:601;
+}
+
+.duration{
+    font-size:18px;
+    color:#dc2626;
+    font-weight:500;
+}
+
+.billing{
+    text-align:center;
+    font-size:14px;
+    margin:12px 0 20px;
+}
+
+.plan-btn{
+    display:block;
+    width:max-content;
+    margin:10px auto;
+    background:#2563eb;
+    color:#fff;
+    text-decoration:none;
+    padding:10px 15px;
+    border-radius:8px;
+    font-weight:601;
+}
+
+.price-card ul{
+    list-style:none;
+    padding:25px;
+    margin:0;
+}
+
+.price-card li{
+    padding:7px 0;
+    font-size:14px;
+}
+
+.fa-check{
+    color:#2563eb;
+    margin-right:8px;
+}
+
+.recommended{
+    position:absolute;
+    top:27px;
+    right:-30px;
+    width:140px;
+    text-align:center;
+    background:#facc15;
+    color:#111;
+    font-size:12px;
+    font-weight:601;
+    padding:6px;
+    transform:rotate(45deg);
+}
+
+/* VIDEO EFFECT */
+
+.pricing-grid:hover .price-card{
+    transform:scale(.92);
+    opacity:.55;
+}
+
+.pricing-grid .price-card:hover{
+    transform:scale(1.08) translateY(-15px);
+    opacity:1;
+    z-index:20;
+    box-shadow:0 35px 70px rgba(37,99,235,.25);
+}
+
+@media(max-width:991px){
+
+    .pricing-grid{
+        grid-template-columns:1fr;
+    }
+
+    .pricing-grid:hover .price-card{
+        transform:none;
+        opacity:1;
+    }
+
+    .pricing-grid .price-card:hover{
+        transform:translateY(-10px);
+    }
+}
+</style>
+<script>
+const monthlyBtn = document.getElementById("monthlyBtn");
+const yearlyBtn = document.getElementById("yearlyBtn");
+
+const prices = document.querySelectorAll(".price-value");
+const billing = document.querySelectorAll(".billing");
+const duration = document.querySelectorAll(".duration");
+
+monthlyBtn.addEventListener("click", () => {
+
+    monthlyBtn.classList.add("active");
+    yearlyBtn.classList.remove("active");
+
+    prices.forEach(price => {
+        price.textContent =
+        Number(price.dataset.month).toLocaleString();
+    });
+
+    duration.forEach(item => {
+        item.textContent = "/ Month";
+    });
+
+    billing[0].textContent = "₹24,999 Billed annually";
+    billing[1].textContent = "₹39,999 Billed annually";
+    billing[2].textContent = "₹50,000 Billed annually";
+
+});
+
+yearlyBtn.addEventListener("click", () => {
+
+    yearlyBtn.classList.add("active");
+    monthlyBtn.classList.remove("active");
+
+    prices.forEach(price => {
+        price.textContent =
+        Number(price.dataset.year).toLocaleString();
+    });
+
+    duration.forEach(item => {
+        item.textContent = "/ Annually";
+    });
+
+    billing[0].textContent = "Billed Yearly";
+    billing[1].textContent = "Billed Yearly";
+    billing[2].textContent = "Billed Yearly";
+
+});
+</script>
+<!-- CTA -->
+<section class="cta-section">
+  <h2>Ready to Transform Your CA Practice?</h2>
+  <p>Join 500+ CA firms already using CAdesk to work smarter, faster, and more accurately.</p>
+  <div class="cta-actions">
+    <a href="signup.html" class="btn-white" style="padding:14px 28px;font-size:16px;">Start Free Trial →</a>
+    <a href="#" data-modal="demo" class="btn-ghost">Book a Demo <i class="fas fa-calendar-check"></i></a>
+  </div>
+</section>
+<!-- DEMO MODAL -->
+<div id="demoModal" style="display:none;position:fixed;inset:0;z-index:10000;background:rgba(0,0,0,0.6);backdrop-filter:blur(8px);align-items:center;justify-content:center;padding:20px;">
+  <div style="background:white;border-radius:24px;padding:40px;max-width:500px;width:100%;max-height:90vh;overflow-y:auto;position:relative;">
+    <button id="closeModal" style="position:absolute;top:16px;right:16px;background:var(--surface);border:none;width:36px;height:36px;border-radius:10px;cursor:pointer;font-size:18px;">✕</button>
+    <div class="tag"><i class="fas fa-calendar-check"></i> Book a Demo</div>
+    <h2 style="font-family:'Poppins',sans-serif;font-weight:600;font-size:1.8rem;margin:10px 0 0px;">Schedule Your Demo</h2>
+    <p style="color:var(--muted);margin-bottom:20px;">Fill in your details and our team will reach out to set up a personalized demo.</p>
+    <form>
+      <div class="form-group"><label>Full Name</label><input type="text" placeholder="Your full name" required></div>
+      <div class="form-group"><label>Email</label><input type="email" placeholder="Your email address" required></div>
+      <div class="form-group"><label>Phone</label><input type="tel" placeholder="Your phone number" maxlength="10" required></div>
+      <button type="submit" class="form-submit" onclick="alert('Thank you! We will contact you soon.');document.getElementById('demoModal').style.display='none';">Schedule Demo <i class="fas fa-arrow-right"></i></button>
+    </form>
+  </div>
+</div>
+<style>
+    #scrollTopBtn{
+    position:fixed;
+    bottom:95px; /* Above your chat button */
+    right:26px;
+
+    width:65px;
+    height:65px;
+
+    border:none;
+    border-radius:50%;
+
+    background:#2b2b2b;
+    color:white;
+
+    font-size:22px;
+    cursor:pointer;
+
+    display:flex;
+    align-items:center;
+    justify-content:center;
+
+    box-shadow:0 5px 20px rgba(0,0,0,.15);
+
+    opacity:0;
+    visibility:hidden;
+
+    transition:.4s ease;
+
+    z-index:9999;
+}
+
+#scrollTopBtn:hover{
+    transform:translateY(-4px);
+    background: #2b2b2b;
+    box-shadow:0 10px 25px rgba(79,70,229,.25);
+}
+
+#scrollTopBtn.show{
+    opacity:1;
+    visibility:visible;
+}
+@media(max-width:768px){
+
+    #scrollTopBtn{
+        width:45px;
+        height:45px;
+
+        right:15px;
+        bottom:80px;
+    }
+}
+</style>
+<script>
+// Progress bar
+window.addEventListener('scroll', () => {
+  const scrolled = (window.scrollY / (document.documentElement.scrollHeight - window.innerHeight)) * 100;
+  document.getElementById('progress-bar').style.width = scrolled + '%';
+  document.getElementById('navbar').classList.toggle('scrolled', window.scrollY > 20);
+});
+
+// Reveal on scroll
+const observer = new IntersectionObserver((entries) => {
+  entries.forEach(e => { if (e.isIntersecting) e.target.classList.add('visible'); });
+}, { threshold: 0.15 });
+document.querySelectorAll('.reveal,.reveal-left,.reveal-right').forEach(el => observer.observe(el));
+
+// FAQ
+document.querySelectorAll('.faq-q').forEach(q => {
+  q.addEventListener('click', () => {
+    const item = q.parentElement;
+    const wasOpen = item.classList.contains('open');
+    document.querySelectorAll('.faq-item').forEach(i => i.classList.remove('open'));
+    if (!wasOpen) item.classList.add('open');
+  });
+});
+
+// Mobile menu
+const mobileBtn = document.getElementById('mobileMenuBtn');
+const mobileMenu = document.getElementById('mobileMenu');
+mobileBtn.addEventListener('click', () => {
+  mobileMenu.classList.toggle('open');
+  mobileBtn.innerHTML = mobileMenu.classList.contains('open') ? '<i class="fas fa-times"></i>' : '<i class="fas fa-bars"></i>';
+});
+document.querySelectorAll('#mobileMenu a').forEach(a => a.addEventListener('click', () => {
+  mobileMenu.classList.remove('open');
+  mobileBtn.innerHTML = '<i class="fas fa-bars"></i>';
+}));
+
+// Demo modal
+const modal = document.getElementById('demoModal');
+document.querySelectorAll('[data-modal="demo"]').forEach(btn => {
+  btn.addEventListener('click', e => { e.preventDefault(); modal.style.display = 'flex'; });
+});
+document.getElementById('closeModal').addEventListener('click', () => { modal.style.display = 'none'; });
+modal.addEventListener('click', e => { if (e.target === modal) modal.style.display = 'none'; });
+</script>
+<!-- FOOTER -->
+<footer>
+  <div class="footer-inner">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <div class="footer-logo">
+    <img src="fgf1.png" alt="CAdesk Logo" class="footer-logo-img">
+      </div>
+        <p>The all-in-one practice management platform for Chartered Accountants across India. Automate, organize, and grow your CA firm.</p>
+        <div class="footer-social">
+          <a href="https://www.instagram.com/techkshetra.info/"><i class="fab fa-instagram"></i></a>
+          <a href="https://www.facebook.com/techkshetrainfo/"><i class="fab fa-facebook-f"></i></a>
+          <a href="https://www.youtube.com/playlist?list=PL9jWx2mKzZwmXc3O11tc3kMQ0s-CgnImi"><i class="fab fa-youtube"></i></a>
+          <a href="https://www.linkedin.com/company/techkshetra-info-solutions-pvt-ltd"><i class="fab fa-linkedin-in"></i></a>
+        </div>
+      </div>
+      <div class="footer-col">
+        <h4>Features</h4>
+        <ul>
+          <li><a href="gst.html">GST Reconciliation</a></li>
+          <li><a href="file.html">File Organizer</a></li>
+          <li><a href="whatsapp.html">WhatsApp Connect</a></li>
+          <li><a href="audit.html">Audit Management</a></li>
+          <li><a href="task.html">Task Management</a></li>
+          <li><a href="billing.html">Automated Billing</a></li>
+          <li><a href="service.html">Service Request</a></li>
+          <li><a href="digital.html">Digital Presence</a></li>
+          <li><a href="mobile.html">Mobile App</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Company</h4>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="pricing.html">Pricing</a></li>
+          <li><a href="blog.html">Blog</a></li>
+          <li><a href="terms.html">Terms and Conditions</a></li>
+          <li><a href="privacy.html">Privacy Policy</a></li>
+          <li><a href="index.html#contact">Contact Us</a></li>
+        </ul>
+        <h4 style="margin-top:24px;">Products</h4>
+        <ul>
+          <li><a href="https://savsoftquiz.com/Savsoft/">Savsoft Quiz</a></li>
+          <li><a href="https://attendify.ai/">Attendify</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Contact</h4>
+        <div class="footer-contact-item"><i class="fas fa-phone-alt"></i><span>+91 8095578899</span></div>
+        <div class="footer-contact-item"><i class="fas fa-envelope"></i><span>contact@techkshetrainfo.com</span></div>
+        <div class="footer-contact-item"><i class="fas fa-map-marker-alt"></i><span>#24, 2nd Floor, GR Pristine, Kathriguppe Main Road, Bengaluru - 560085</span></div>
+        <a href="https://cadesk.ai/public/CAdesk_Brochure_2026_Final.pdf" style="display:inline-flex;align-items:center;gap:8px;background:rgba(255,255,255,0.08);border-radius:10px;padding:10px 16px;color:rgba(255,255,255,0.7);text-decoration:none;font-size:14px;margin-top:16px;transition:all .2s;" onmouseover="this.style.background='rgba(37,99,235,0.3)';this.style.color='white';" onmouseout="this.style.background='rgba(255,255,255,0.08)';this.style.color='rgba(255,255,255,0.7)';">
+          <i class="fas fa-download"></i> Download Brochure
+        </a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2025 CAdesk. All rights reserved. Powered by <a href="https://techkshetrainfo.com/home/">TechKshetra Info Solutions Pvt. Ltd.</a></p>
+      <p><a href="privacy.html">Privacy Policy</a> · <a href="terms.html">Terms</a></p>
+    </div>
+  </div>
+</footer>
